@@ -24,7 +24,7 @@ export function Leaderboard({ entries, loading = false }: { entries?: Leaderboar
       <div className="empty-state">
         <Snowflake size={34} aria-hidden="true" />
         <h3>Здесь пока тихо и снежно</h3>
-        <p>Завершите первую игру — и откройте Зал зимней славы.</p>
+        <p>Завершите первую игру — и ваш результат появится здесь.</p>
       </div>
     );
   }

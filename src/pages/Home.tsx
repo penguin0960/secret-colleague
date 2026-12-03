@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { ArrowRight, LoaderCircle, RotateCcw, Snowflake, Sparkles, UserRound } from "lucide-react";
+import { ArrowRight, LoaderCircle, RotateCcw, Snowflake, Sparkles, Trophy, UserRound } from "lucide-react";
+import { Link } from "react-router";
 import { trpc } from "@/providers/trpc";
 import { Leaderboard } from "@/components/Leaderboard";
 import { PineconeIcon, ScoreBadge } from "@/components/Score";
@@ -211,6 +212,11 @@ export default function Home() {
                 {!startMutation.isPending && <ArrowRight size={22} />}
               </button>
             </form>
+            <Link to="/hall-of-fame" className="hall-of-fame-link">
+              <Trophy size={21} aria-hidden="true" />
+              <span><strong>Зал зимней славы</strong><small>Посмотреть рейтинг без игры</small></span>
+              <ArrowRight size={20} aria-hidden="true" />
+            </Link>
           </section>
         </main>
       ) : game.status === "in_progress" && game.currentPhoto ? (
