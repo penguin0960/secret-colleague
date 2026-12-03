@@ -11,6 +11,9 @@ import { getDb } from "./queries/connection";
 // Смените пароль здесь перед публикацией приложения.
 const ADMIN_PASSWORD = "admin123";
 const ADMIN_COOKIE = "winter_admin";
+// Предпросмотр может быть встроен в страницу Kimi: Partitioned сохраняет
+// admin-cookie в таком iframe, а Secure обязателен для SameSite=None и CHIPS.
+const ADMIN_COOKIE_OPTIONS = "HttpOnly; Path=/; SameSite=None; Secure; Partitioned";
 const SESSION_SECONDS = 8 * 60 * 60;
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 
@@ -88,16 +91,15 @@ export const adminRouter = createRouter({
     const payload = Buffer.from(
       JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }),
     ).toString("base64url");
-    const secure = ctx.req.headers.get("x-forwarded-proto") === "https" ? "; Secure" : "";
     ctx.resHeaders.append(
       "Set-Cookie",
-      `${ADMIN_COOKIE}=${payload}.${sign(payload)}; HttpOnly; Path=/; SameSite=Strict; Max-Age=${SESSION_SECONDS}${secure}`,
+      `${ADMIN_COOKIE}=${payload}.${sign(payload)}; ${ADMIN_COOKIE_OPTIONS}; Max-Age=${SESSION_SECONDS}`,
     );
     return { authenticated: true };
   }),
 
   logout: publicQuery.mutation(({ ctx }) => {
-    ctx.resHeaders.append("Set-Cookie", `${ADMIN_COOKIE}=; HttpOnly; Path=/; SameSite=Strict; Max-Age=0`);
+    ctx.resHeaders.append("Set-Cookie", `${ADMIN_COOKIE}=; ${ADMIN_COOKIE_OPTIONS}; Max-Age=0`);
     return { authenticated: false };
   }),
 
