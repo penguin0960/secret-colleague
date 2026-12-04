@@ -6,6 +6,7 @@ import { REGION_LABELS, REGIONS, isRegion, type Region } from "@contracts/types"
 import { Leaderboard } from "@/components/Leaderboard";
 import { PineconeIcon, ScoreBadge } from "@/components/Score";
 import { SiteHeader, WinterScene } from "@/components/WinterScene";
+import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
 type GameState = {
   token: string;
@@ -77,6 +78,7 @@ export default function Home() {
   const [imageReady, setImageReady] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
   const [startCelebration, setStartCelebration] = useState(0);
+  const [welcomeOpen, setWelcomeOpen] = useState(true);
   const utils = trpc.useUtils();
   const debouncedName = useDebouncedValue(name, 450);
 
@@ -193,6 +195,26 @@ export default function Home() {
     <div className="app-shell">
       <WinterScene />
       <SiteHeader />
+
+      <Dialog open={welcomeOpen} onOpenChange={setWelcomeOpen}>
+        <DialogContent className="welcome-dialog">
+          <div className="welcome-card">
+            <div className="welcome-emblem" aria-hidden="true"><Snowflake size={34} /></div>
+            <span className="panel-step">Mango Office · HR-команда</span>
+            <DialogTitle>Привет!</DialogTitle>
+            <DialogDescription className="welcome-copy">
+              <span>На связи HR-команда Mango Office, мы подготовили эту игру, чтобы ты снова окунулся в атмосферу детства, где каждый праздник ощущался по истине волшебно, где шерстяная варежка прилипала к качеле, мама будила с утра горячими блинчиками, а выпавший снег означал румянец на щечках.</span>
+              <span>Сейчас ты сможешь проверить свою интуицию: угадай, кто из этих очаровательных карапузов сейчас закрывает сложные задачи и проводит деловые созвоны</span>
+            </DialogDescription>
+            <DialogClose asChild>
+              <button type="button" className="primary-button welcome-button">
+                В игру!
+                <ArrowRight size={21} aria-hidden="true" />
+              </button>
+            </DialogClose>
+          </div>
+        </DialogContent>
+      </Dialog>
 
       {loadingSavedGame ? (
         <main className="center-state" role="status">
