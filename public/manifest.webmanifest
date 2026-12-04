@@ -1,0 +1,15 @@
+{
+  "name": "Угадай коллегу — новогодняя игра",
+  "short_name": "Угадай коллегу",
+  "description": "Узнавайте коллег по фотографиям и собирайте снежинки.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#001e37",
+  "theme_color": "#001e37",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
