@@ -1,5 +1,5 @@
-import { useEffect, useState, type FormEvent } from "react";
-import { ArrowRight, LoaderCircle, MapPin, RotateCcw, Snowflake, Sparkles, Timer, Trophy, UserRound } from "lucide-react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { ArrowRight, LoaderCircle, MapPin, RotateCcw, Snowflake, Sparkles, Timer, Trophy, UserRound, Volume2, VolumeX } from "lucide-react";
 import { Link } from "react-router";
 import { trpc } from "@/providers/trpc";
 import { REGION_LABELS, REGIONS, isRegion, type Region } from "@contracts/types";
@@ -23,6 +23,7 @@ type GameState = {
 };
 
 type Feedback = { id: number; correct: boolean; expectedName: string };
+type IntroStatus = "paused" | "playing" | "ended" | "unavailable";
 
 function useDebouncedValue(value: string, delay: number) {
   const [debounced, setDebounced] = useState(value);
@@ -79,6 +80,9 @@ export default function Home() {
   const [imageFailed, setImageFailed] = useState(false);
   const [startCelebration, setStartCelebration] = useState(0);
   const [welcomeOpen, setWelcomeOpen] = useState(true);
+  const [introStatus, setIntroStatus] = useState<IntroStatus>("paused");
+  const introAudioRef = useRef<HTMLAudioElement>(null);
+  const autoplayAttemptedRef = useRef(false);
   const utils = trpc.useUtils();
   const debouncedName = useDebouncedValue(name, 450);
 
@@ -106,6 +110,15 @@ export default function Home() {
     }, 0);
     return () => window.clearTimeout(timer);
   }, [stateQuery.error]);
+
+  useEffect(() => {
+    if (!welcomeOpen || autoplayAttemptedRef.current) return;
+    autoplayAttemptedRef.current = true;
+    const audio = introAudioRef.current;
+    if (!audio) return;
+    // Autoplay is allowed only in some browsers; otherwise the visible sound button starts it.
+    void audio.play().catch(() => undefined);
+  }, [welcomeOpen]);
 
   useEffect(() => {
     if (!feedback) return;
@@ -152,6 +165,35 @@ export default function Home() {
     onError: (error) => setAnswerError(error.message),
   });
 
+  function stopIntro() {
+    const audio = introAudioRef.current;
+    if (audio) {
+      audio.pause();
+      audio.currentTime = 0;
+    }
+    setIntroStatus("paused");
+  }
+
+  function handleWelcomeChange(open: boolean) {
+    if (!open) stopIntro();
+    setWelcomeOpen(open);
+  }
+
+  async function toggleIntro() {
+    const audio = introAudioRef.current;
+    if (!audio || introStatus === "unavailable") return;
+    if (!audio.paused) {
+      audio.pause();
+      return;
+    }
+    if (introStatus === "ended") audio.currentTime = 0;
+    try {
+      await audio.play();
+    } catch {
+      setIntroStatus("paused");
+    }
+  }
+
   function handleStart(event: FormEvent) {
     event.preventDefault();
     if (name.trim().length < 2) {
@@ -190,13 +232,20 @@ export default function Home() {
 
   const loadingSavedGame = Boolean(token && !game && stateQuery.isLoading);
   const pastResult = lookupQuery.data?.found ? lookupQuery.data : null;
+  const introActionLabel = introStatus === "playing"
+    ? "Пауза"
+    : introStatus === "ended"
+      ? "Слушать снова"
+      : introStatus === "unavailable"
+        ? "Аудио недоступно"
+        : "Включить · 21 секунда";
 
   return (
     <div className="app-shell">
       <WinterScene />
       <SiteHeader />
 
-      <Dialog open={welcomeOpen} onOpenChange={setWelcomeOpen}>
+      <Dialog open={welcomeOpen} onOpenChange={handleWelcomeChange}>
         <DialogContent className="welcome-dialog">
           <div className="welcome-card">
             <div className="welcome-emblem" aria-hidden="true"><Snowflake size={34} /></div>
@@ -206,8 +255,34 @@ export default function Home() {
               <span>На связи HR-команда Mango Office, мы подготовили эту игру, чтобы ты снова окунулся в атмосферу детства, где каждый праздник ощущался по истине волшебно, где шерстяная варежка прилипала к качеле, мама будила с утра горячими блинчиками, а выпавший снег означал румянец на щечках.</span>
               <span>Сейчас ты сможешь проверить свою интуицию: угадай, кто из этих очаровательных карапузов сейчас закрывает сложные задачи и проводит деловые созвоны</span>
             </DialogDescription>
+            <div className="welcome-audio">
+              <audio
+                ref={introAudioRef}
+                src="/audio/winter-intro.mp3"
+                preload="auto"
+                onPlay={() => setIntroStatus("playing")}
+                onPause={() => setIntroStatus("paused")}
+                onEnded={() => setIntroStatus("ended")}
+                onError={() => setIntroStatus("unavailable")}
+              />
+              <button
+                type="button"
+                className={`welcome-music-button ${introStatus === "playing" ? "is-playing" : ""}`}
+                onClick={toggleIntro}
+                aria-pressed={introStatus === "playing"}
+                aria-label={`Музыкальное интро: ${introActionLabel}`}
+                disabled={introStatus === "unavailable"}
+              >
+                {introStatus === "playing" ? <Volume2 size={21} aria-hidden="true" /> : <VolumeX size={21} aria-hidden="true" />}
+                <span className="welcome-music-copy">
+                  <strong>Зимняя музыкальная заставка</strong>
+                  <small>{introActionLabel}</small>
+                </span>
+                <span className="welcome-music-bars" aria-hidden="true"><i /><i /><i /><i /></span>
+              </button>
+            </div>
             <DialogClose asChild>
-              <button type="button" className="primary-button welcome-button">
+              <button type="button" className="primary-button welcome-button" onClick={stopIntro}>
                 В игру!
                 <ArrowRight size={21} aria-hidden="true" />
               </button>
