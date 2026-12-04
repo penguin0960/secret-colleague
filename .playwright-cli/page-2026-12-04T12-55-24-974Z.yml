@@ -1,0 +1,146 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e93]:
+    - banner [ref=f1e94]:
+      - link "Угадай коллегу — на главную" [ref=f1e95] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e109]: Угадай коллегу
+      - link "Для организатора" [ref=f1e110] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=f1e111]:
+      - generic [ref=f1e112]:
+        - link "На главную" [ref=f1e113] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e116]: Открыто для всех
+        - heading "Зал зимней славы" [level=1] [ref=f1e120]: Залзимней славы
+        - paragraph [ref=f1e121]: Результаты коллег, которые уже прошли игру. Чтобы посмотреть рейтинг, входить и угадывать коллег не нужно.
+      - region [ref=f1e122]:
+        - generic [ref=f1e123]:
+          - generic [ref=f1e124]:
+            - generic [ref=f1e125]: Рейтинг команды
+            - heading "Лучшие результаты" [level=2] [ref=f1e126]
+          - generic [ref=f1e127]: Без входа и игры
+        - group "Фильтр рейтинга по региону" [ref=f1e134]:
+          - button "Все регионы 9" [pressed] [ref=f1e135] [cursor=pointer]:
+            - text: Все регионы
+            - generic [ref=f1e136]: "9"
+          - button "Юг 2" [ref=f1e137] [cursor=pointer]:
+            - text: Юг
+            - generic [ref=f1e138]: "2"
+          - button "Поволжье 6" [ref=f1e139] [cursor=pointer]:
+            - text: Поволжье
+            - generic [ref=f1e140]: "6"
+          - button "Северо-Запад 1" [ref=f1e141] [cursor=pointer]:
+            - text: Северо-Запад
+            - generic [ref=f1e142]: "1"
+        - generic [ref=f1e143]:
+          - list "Первые три места" [ref=f1e144]:
+            - listitem [ref=f1e145]:
+              - generic [ref=f1e151]: "01"
+              - strong [ref=f1e155]: Милка
+              - generic [ref=f1e156]: Северо-Запад
+              - generic "7 снежинок, 2 шишек" [ref=f1e157]:
+                - generic [ref=f1e158]: "7"
+                - generic [ref=f1e173]: "2"
+              - generic [ref=f1e178]:
+                - generic [ref=f1e179]: Детектив года
+                - generic [ref=f1e180]: Скоростной
+            - listitem [ref=f1e181]:
+              - generic [ref=f1e182]: "02"
+              - strong [ref=f1e190]: Милочка
+              - generic [ref=f1e191]: Юг
+              - generic "3 снежинок, 6 шишек" [ref=f1e192]:
+                - generic [ref=f1e193]: "3"
+                - generic [ref=f1e208]: "6"
+            - listitem [ref=f1e213]:
+              - generic [ref=f1e214]: "03"
+              - strong [ref=f1e222]: Посевина Ольга
+              - generic [ref=f1e223]: Юг
+              - generic "2 снежинок, 7 шишек" [ref=f1e224]:
+                - generic [ref=f1e225]: "2"
+                - generic [ref=f1e240]: "7"
+          - list "Остальные результаты" [ref=f1e245]:
+            - listitem [ref=f1e246]:
+              - generic "Место 4" [ref=f1e247]: "04"
+              - generic [ref=f1e248]:
+                - generic [ref=f1e249]:
+                  - strong [ref=f1e250]: Кристина Тахалькова
+                  - generic [ref=f1e251]: Поволжье
+                - generic [ref=f1e252]: 4 декабря в 20:13
+              - generic [ref=f1e253]:
+                - generic "Снежинки" [ref=f1e254]:
+                  - generic [ref=f1e268]: "1"
+                  - generic [ref=f1e269]: снежинок
+                - generic "Шишки" [ref=f1e270]:
+                  - generic [ref=f1e274]: "0"
+                  - generic [ref=f1e275]: шишек
+            - listitem [ref=f1e276]:
+              - generic "Место 5" [ref=f1e277]: "05"
+              - generic [ref=f1e278]:
+                - generic [ref=f1e279]:
+                  - strong [ref=f1e280]: Кристина Тахалькова
+                  - generic [ref=f1e281]: Поволжье
+                - generic [ref=f1e282]: 4 декабря в 20:21
+              - generic [ref=f1e283]:
+                - generic "Снежинки" [ref=f1e284]:
+                  - generic [ref=f1e298]: "1"
+                  - generic [ref=f1e299]: снежинок
+                - generic "Шишки" [ref=f1e300]:
+                  - generic [ref=f1e304]: "0"
+                  - generic [ref=f1e305]: шишек
+            - listitem [ref=f1e306]:
+              - generic "Место 6" [ref=f1e307]: "06"
+              - generic [ref=f1e308]:
+                - generic [ref=f1e309]:
+                  - strong [ref=f1e310]: Екатерина Рысакова
+                  - generic [ref=f1e311]: Поволжье
+                - generic [ref=f1e312]: 4 декабря в 20:20
+              - generic [ref=f1e313]:
+                - generic "Снежинки" [ref=f1e314]:
+                  - generic [ref=f1e328]: "1"
+                  - generic [ref=f1e329]: снежинок
+                - generic "Шишки" [ref=f1e330]:
+                  - generic [ref=f1e334]: "1"
+                  - generic [ref=f1e335]: шишек
+            - listitem [ref=f1e336]:
+              - generic "Место 7" [ref=f1e337]: "07"
+              - generic [ref=f1e338]:
+                - generic [ref=f1e339]:
+                  - strong [ref=f1e340]: Кристина Тахалькова
+                  - generic [ref=f1e341]: Поволжье
+                - generic [ref=f1e342]: 4 декабря в 20:15
+              - generic [ref=f1e343]:
+                - generic "Снежинки" [ref=f1e344]:
+                  - generic [ref=f1e358]: "0"
+                  - generic [ref=f1e359]: снежинок
+                - generic "Шишки" [ref=f1e360]:
+                  - generic [ref=f1e364]: "1"
+                  - generic [ref=f1e365]: шишек
+            - listitem [ref=f1e366]:
+              - generic "Место 8" [ref=f1e367]: "08"
+              - generic [ref=f1e368]:
+                - generic [ref=f1e369]:
+                  - strong [ref=f1e370]: Кристина Тахалькова
+                  - generic [ref=f1e371]: Поволжье
+                - generic [ref=f1e372]: 4 декабря в 20:16
+              - generic [ref=f1e373]:
+                - generic "Снежинки" [ref=f1e374]:
+                  - generic [ref=f1e388]: "0"
+                  - generic [ref=f1e389]: снежинок
+                - generic "Шишки" [ref=f1e390]:
+                  - generic [ref=f1e394]: "1"
+                  - generic [ref=f1e395]: шишек
+            - listitem [ref=f1e396]:
+              - generic "Место 9" [ref=f1e397]: "09"
+              - generic [ref=f1e398]:
+                - generic [ref=f1e399]:
+                  - strong [ref=f1e400]: Екатерина Рысакова
+                  - generic [ref=f1e401]: Поволжье
+                - generic [ref=f1e402]: 4 декабря в 20:19
+              - generic [ref=f1e403]:
+                - generic "Снежинки" [ref=f1e404]:
+                  - generic [ref=f1e418]: "0"
+                  - generic [ref=f1e419]: снежинок
+                - generic "Шишки" [ref=f1e420]:
+                  - generic [ref=f1e424]: "1"
+                  - generic [ref=f1e425]: шишек
+  - region "Notifications alt+T"

@@ -205,7 +205,7 @@ export default function Home() {
             <div className="season-tag"><Sparkles size={16} aria-hidden="true" /> Новогодняя командная игра</div>
             <h1>Угадай<br /><span>коллегу</span></h1>
             <p>Узнаёте команду не только по переписке? Проверим. Один портрет, одно имя — и немного зимнего волшебства.</p>
-            <div className="start-hint"><Snowflake size={20} aria-hidden="true" /><span>Верный ответ — снежинка.<br />Ошибка — шишка.</span></div>
+            <div className="start-hint"><Snowflake size={20} aria-hidden="true" /><span>Верный ответ — снежинка.<br />{" "}Ошибка — шишка.</span></div>
           </section>
 
           <section className="paper-panel start-panel" aria-labelledby="start-title">

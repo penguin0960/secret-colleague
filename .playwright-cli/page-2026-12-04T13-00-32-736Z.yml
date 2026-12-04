@@ -1,0 +1,43 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e2401]:
+    - banner [ref=f1e2402]:
+      - link "Угадай коллегу — на главную" [ref=f1e2403] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e2417]: Угадай коллегу
+      - link "Для организатора" [ref=f1e2418] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=f1e2419]:
+      - generic [ref=f1e2420]:
+        - generic [ref=f1e2421]: Новогодняя командная игра
+        - heading "Угадай коллегу" [level=1] [ref=f1e2425]: Угадайколлегу
+        - paragraph [ref=f1e2426]: Узнаёте команду не только по переписке? Проверим. Один портрет, одно имя — и немного зимнего волшебства.
+        - generic [ref=f1e2427]: Верный ответ — снежинка. Ошибка — шишка.
+      - region [ref=f1e2442]:
+        - generic [ref=f1e2443]: Начнём знакомство
+        - heading "Как вас зовут?" [level=2] [ref=f1e2444]
+        - paragraph [ref=f1e2445]: Регистрация не нужна. Сохраним имя, прогресс и результат.
+        - generic [ref=f1e2446]:
+          - generic [ref=f1e2447]:
+            - textbox "Имя и фамилия" [ref=f1e2448]:
+              - /placeholder: " "
+            - generic: Имя и фамилия
+          - generic [ref=f1e2449]: Можно вводить без учёта регистра и лишних пробелов.
+          - group "Ваш регион" [ref=f1e2450]:
+            - generic [ref=f1e2455]:
+              - generic [ref=f1e2456] [cursor=pointer]:
+                - radio "Юг" [ref=f1e2457]
+                - text: Юг
+              - generic [ref=f1e2458] [cursor=pointer]:
+                - radio "Поволжье" [ref=f1e2459]
+                - text: Поволжье
+              - generic [ref=f1e2460] [cursor=pointer]:
+                - radio "Северо-Запад" [ref=f1e2461]
+                - text: Северо-Запад
+            - generic [ref=f1e2462]: Покажем фотографии коллег только из этого региона.
+          - button "Начать игру" [ref=f1e2463] [cursor=pointer]
+        - link "Зал зимней славы Посмотреть рейтинг без игры" [ref=f1e2479] [cursor=pointer]:
+          - /url: /hall-of-fame
+          - generic [ref=f1e2486]:
+            - strong [ref=f1e2487]: Зал зимней славы
+            - generic [ref=f1e2488]: Посмотреть рейтинг без игры
+  - region "Notifications alt+T"

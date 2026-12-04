@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - link "Угадай коллегу — на главную" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e19]: Угадай коллегу
+      - link "Для организатора" [ref=e20] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]: Новогодняя командная игра
+        - heading "Угадай коллегу" [level=1] [ref=e27]: Угадайколлегу
+        - paragraph [ref=e28]: Узнаёте команду не только по переписке? Проверим. Один портрет, одно имя — и немного зимнего волшебства.
+        - generic [ref=e29]: Верный ответ — снежинка. Ошибка — шишка.
+      - region [ref=e44]:
+        - generic [ref=e45]: Начнём знакомство
+        - heading "Как вас зовут?" [level=2] [ref=e46]
+        - paragraph [ref=e47]: Регистрация не нужна. Сохраним имя, прогресс и результат.
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - textbox "Имя и фамилия" [ref=e50]:
+              - /placeholder: " "
+            - generic: Имя и фамилия
+          - generic [ref=e51]: Можно вводить без учёта регистра и лишних пробелов.
+          - group "Ваш регион" [ref=e52]:
+            - generic [ref=e57]:
+              - generic [ref=e58] [cursor=pointer]:
+                - radio "Юг" [ref=e59]
+                - text: Юг
+              - generic [ref=e60] [cursor=pointer]:
+                - radio "Поволжье" [ref=e61]
+                - text: Поволжье
+              - generic [ref=e62] [cursor=pointer]:
+                - radio "Северо-Запад" [ref=e63]
+                - text: Северо-Запад
+            - generic [ref=e64]: Покажем фотографии коллег только из этого региона.
+          - button "Начать игру" [ref=e65] [cursor=pointer]
+        - link "Зал зимней славы Посмотреть рейтинг без игры" [ref=e81] [cursor=pointer]:
+          - /url: /hall-of-fame
+          - generic [ref=e88]:
+            - strong [ref=e89]: Зал зимней славы
+            - generic [ref=e90]: Посмотреть рейтинг без игры
+  - region "Notifications alt+T"

@@ -1,0 +1,44 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e1080]:
+    - banner [ref=f1e1081]:
+      - link "Угадай коллегу — на главную" [ref=f1e1082] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e1096]: Угадай коллегу
+      - link "Для организатора" [ref=f1e1097] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=f1e1098]:
+      - generic [ref=f1e1170]:
+        - generic [ref=f1e1171]:
+          - generic [ref=f1e1172]:
+            - generic [ref=f1e1173]: Играет Тест Вёрстки 0457
+            - generic [ref=f1e1174]: Юг
+          - generic [ref=f1e1178]: Фотография 2 из 10
+        - timer "Время игры" [ref=f1e1179]:
+          - generic [ref=f1e1183]: 00:31
+        - generic [ref=f1e1184]:
+          - 'generic "Снежинки: 0" [ref=f1e1185]':
+            - generic [ref=f1e1200]: Снежинки
+            - strong [ref=f1e1201]: "0"
+          - 'generic "Шишки: 1" [ref=f1e1240]':
+            - generic [ref=f1e1207]: Шишки
+            - strong [ref=f1e1208]: "1"
+      - generic [ref=f1e1221]:
+        - region "Фотография коллеги" [ref=f1e1222]:
+          - generic [ref=f1e1242]: Проявляем фото…
+          - img "Коллега, которого нужно узнать" [ref=f1e1245]
+          - generic [ref=f1e1225]: Кто в кадре?
+        - region [ref=f1e1226]:
+          - generic [ref=f1e1227]: Ваш вариант
+          - heading "Кто этот замечательный человек?" [level=1] [ref=f1e1228]: Кто этотзамечательный человек?
+          - paragraph [ref=f1e1229]: "Введи фамилию коллеги, желательно - без ошибок (:"
+          - generic [ref=f1e1230]:
+            - generic [ref=f1e1231]: Фамилия коллеги
+            - textbox "Фамилия коллеги" [ref=f1e1232]:
+              - /placeholder: Например, Петров
+            - button "Ответить" [disabled] [ref=f1e1233]
+          - button "Сменить игрока" [ref=f1e1239] [cursor=pointer]
+    - status [ref=f1e1251]:
+      - generic [ref=f1e1256]:
+        - strong [ref=f1e1257]: +1 шишка
+        - generic [ref=f1e1258]: "Правильный ответ: Анастасия Куликова. Следующее фото!"
+  - region "Notifications alt+T"

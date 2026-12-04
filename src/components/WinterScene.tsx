@@ -13,7 +13,40 @@ type SnowParticle = {
 };
 
 export function WinterScene() {
+  const sceneRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const scene = sceneRef.current;
+    if (!scene) return;
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let frameId = 0;
+
+    function updateParallax() {
+      frameId = 0;
+      const offset = motionQuery.matches ? 0 : Math.min(window.scrollY * 0.06, 36);
+      scene!.style.setProperty("--parallax-offset", `${offset}px`);
+    }
+
+    function requestParallaxUpdate() {
+      if (!frameId) frameId = window.requestAnimationFrame(updateParallax);
+    }
+
+    function handleMotionChange() {
+      window.cancelAnimationFrame(frameId);
+      frameId = 0;
+      updateParallax();
+    }
+
+    updateParallax();
+    window.addEventListener("scroll", requestParallaxUpdate, { passive: true });
+    motionQuery.addEventListener("change", handleMotionChange);
+    return () => {
+      window.cancelAnimationFrame(frameId);
+      window.removeEventListener("scroll", requestParallaxUpdate);
+      motionQuery.removeEventListener("change", handleMotionChange);
+    };
+  }, []);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -31,7 +64,7 @@ export function WinterScene() {
       context!.clearRect(0, 0, width, height);
       for (const particle of particles) {
         if (advance) {
-          particle.phase += 0.008;
+          particle.phase += 0.006 + particle.radius * 0.001;
           particle.y += particle.speed;
           particle.x += Math.sin(particle.phase) * particle.drift;
           if (particle.y > height + 12) {
@@ -42,7 +75,7 @@ export function WinterScene() {
           if (particle.x > width + 12) particle.x = -12;
         }
         context!.beginPath();
-        context!.fillStyle = `rgba(255, 255, 255, ${particle.alpha})`;
+        context!.fillStyle = `rgba(214, 228, 255, ${particle.alpha})`;
         context!.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
         context!.fill();
       }
@@ -66,16 +99,19 @@ export function WinterScene() {
       const ratio = Math.min(window.devicePixelRatio || 1, 2);
       canvas!.width = Math.round(width * ratio);
       canvas!.height = Math.round(height * ratio);
-      const count = Math.min(52, Math.max(24, Math.floor(width / 28)));
-      particles = Array.from({ length: count }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        radius: 0.7 + Math.random() * 1.8,
-        speed: 0.18 + Math.random() * 0.55,
-        drift: 0.04 + Math.random() * 0.16,
-        phase: Math.random() * Math.PI * 2,
-        alpha: 0.18 + Math.random() * 0.5,
-      }));
+      const count = width >= 1024 ? 150 : Math.min(120, Math.max(60, Math.floor(width / 4)));
+      particles = Array.from({ length: count }, () => {
+        const radius = 0.55 + Math.random() * 1.85;
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius,
+          speed: 0.1 + radius * 0.17 + Math.random() * 0.18,
+          drift: 0.025 + Math.random() * 0.15,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.6 + Math.random() * 0.3,
+        };
+      });
       start();
     }
 
@@ -90,27 +126,42 @@ export function WinterScene() {
   }, []);
 
   return (
-    <div className="winter-scene" aria-hidden="true">
+    <div ref={sceneRef} className="winter-scene" aria-hidden="true">
+      <div className="scene-base" />
       <div className="aurora">
-        <span className="aurora-cyan" />
+        <span className="aurora-ice" />
         <span className="aurora-amber" />
-        <span className="aurora-berry" />
+        <span className="aurora-ice-secondary" />
       </div>
-      <div className="winter-grain" />
-      <canvas ref={canvasRef} className="snow-canvas" />
-      <svg className="garland" viewBox="0 0 1440 110" preserveAspectRatio="none">
-        <path d="M-20 16 Q180 105 360 34 T720 34 T1080 34 T1460 20" className="garland-wire" />
-        {[
-          [90, 55], [220, 69], [355, 35], [505, 68], [650, 58], [790, 61], [935, 65], [1080, 35], [1225, 65], [1370, 48],
-        ].map(([cx, cy], index) => (
-          <g key={index} className={`garland-bulb bulb-${(index % 3) + 1}`}>
-            <line x1={cx} y1={cy - 9} x2={cx} y2={cy} />
-            <circle cx={cx} cy={cy + 7} r="5" />
+      <div className="depth-rings" />
+      <div className="distant-landscape">
+        <svg className="winter-horizon" viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <defs>
+            <path id="winter-tree" d="M0 58 L18 32 L10 34 L25 7 L40 34 L32 32 L50 58 Z" />
+          </defs>
+          <path className="winter-mountains" d="M0 214 L135 96 L225 178 L360 54 L520 202 L680 92 L835 204 L1000 62 L1160 190 L1300 108 L1440 198 L1440 320 L0 320 Z" />
+          <path className="winter-snow-ridge" d="M0 214 L135 96 L225 178 L360 54 L520 202 L680 92 L835 204 L1000 62 L1160 190 L1300 108 L1440 198" />
+          <g className="winter-forest">
+            <use href="#winter-tree" x="14" y="218" />
+            <use href="#winter-tree" x="78" y="230" transform="scale(0.8)" />
+            <use href="#winter-tree" x="160" y="213" transform="scale(1.15)" />
+            <use href="#winter-tree" x="265" y="226" />
+            <use href="#winter-tree" x="1110" y="218" transform="scale(1.1)" />
+            <use href="#winter-tree" x="1200" y="230" transform="scale(0.82)" />
+            <use href="#winter-tree" x="1300" y="208" transform="scale(1.2)" />
+            <use href="#winter-tree" x="1380" y="225" />
           </g>
-        ))}
-      </svg>
-      <Snowflake className="scene-flake scene-flake-one" strokeWidth={0.7} />
-      <Snowflake className="scene-flake scene-flake-two" strokeWidth={0.7} />
+          <path className="winter-roofs" d="M905 320 V254 L955 214 L1005 254 V320 Z M1025 320 V270 L1062 240 L1099 270 V320 Z" />
+        </svg>
+      </div>
+      <Snowflake className="scene-flake scene-flake-one" strokeWidth={0.65} />
+      <Snowflake className="scene-flake scene-flake-two" strokeWidth={0.65} />
+      <Snowflake className="scene-flake scene-flake-three" strokeWidth={0.55} />
+      <canvas ref={canvasRef} className="snow-canvas" />
+      <div className="light-rays" />
+      <div className="soft-glows" />
+      <div className="winter-grain" />
+      <div className="scene-vignette" />
     </div>
   );
 }

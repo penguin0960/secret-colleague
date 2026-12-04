@@ -1,0 +1,215 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e1259]:
+    - banner [ref=f1e1260]:
+      - link "Угадай коллегу — на главную" [ref=f1e1261] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e1275]: Угадай коллегу
+      - link "Вернуться к игре" [ref=f1e1276] [cursor=pointer]:
+        - /url: /
+    - main [ref=f1e1277]:
+      - generic [ref=f1e1278]:
+        - generic [ref=f1e1279]:
+          - generic [ref=f1e1280]: Панель организатора
+          - heading "Новогодняя мастерская" [level=1] [ref=f1e1281]
+          - paragraph [ref=f1e1282]: Управление фотографиями, играми и рейтингом.
+        - generic [ref=f1e1283]:
+          - generic [ref=f1e1284]:
+            - generic [ref=f1e1290]: Фотографий в базе
+            - strong [ref=f1e1291]: 35/200
+          - button "Выйти" [ref=f1e1292] [cursor=pointer]
+      - tablist "Разделы админки" [ref=f1e1296]:
+        - tab "Фотографии" [ref=f1e1297] [cursor=pointer]
+        - tab "Игроки и результаты" [active] [selected] [ref=f1e1303] [cursor=pointer]
+      - tabpanel "Игроки и результаты" [ref=f1e1888]:
+        - region [ref=f1e1889]:
+          - generic [ref=f1e1890]:
+            - generic [ref=f1e1891]:
+              - generic [ref=f1e1892]: История игр
+              - heading "Игроки и результаты" [level=2] [ref=f1e1893]
+            - generic [ref=f1e1894]: "Показано записей: 15 из 15"
+          - group "Фильтр результатов по региону" [ref=f1e1895]:
+            - button "Все 15" [pressed] [ref=f1e1896] [cursor=pointer]:
+              - text: Все
+              - generic [ref=f1e1897]: "15"
+            - button "Юг 4" [ref=f1e1898] [cursor=pointer]:
+              - text: Юг
+              - generic [ref=f1e1899]: "4"
+            - button "Поволжье 9" [ref=f1e1900] [cursor=pointer]:
+              - text: Поволжье
+              - generic [ref=f1e1901]: "9"
+            - button "Северо-Запад 2" [ref=f1e1902] [cursor=pointer]:
+              - text: Северо-Запад
+              - generic [ref=f1e1903]: "2"
+          - table "Игроки и результаты" [ref=f1e1904]:
+            - row "Игрок Результат Статус Дата Действия" [ref=f1e1905]:
+              - columnheader "Игрок" [ref=f1e1906]
+              - columnheader "Результат" [ref=f1e1907]
+              - columnheader "Статус" [ref=f1e1908]
+              - columnheader "Дата" [ref=f1e1909]
+              - columnheader "Действия"
+            - row [ref=f1e1911]:
+              - cell "Тест Вёрстки 0457 Юг" [ref=f1e1912]:
+                - strong [ref=f1e1913]: Тест Вёрстки 0457
+                - generic [ref=f1e1914]: Юг
+              - cell "0 1 из 1" [ref=f1e1915]:
+                - generic [ref=f1e1916]: "0"
+                - generic [ref=f1e1930]: "1"
+                - generic [ref=f1e1934]: из 1
+              - cell "В процессе" [ref=f1e1935]
+              - cell "04.12.2026, 20:57" [ref=f1e1937]
+              - button "Удалить результат игрока Тест Вёрстки 0457" [ref=f1e1938] [cursor=pointer]
+            - row [ref=f1e1942]:
+              - cell "ва Северо-Запад" [ref=f1e1943]:
+                - strong [ref=f1e1944]: ва
+                - generic [ref=f1e1945]: Северо-Запад
+              - cell "0 0 из 0" [ref=f1e1946]:
+                - generic [ref=f1e1947]: "0"
+                - generic [ref=f1e1961]: "0"
+                - generic [ref=f1e1965]: из 0
+              - cell "В процессе" [ref=f1e1966]
+              - cell "04.12.2026, 20:35" [ref=f1e1968]
+              - button "Удалить результат игрока ва" [ref=f1e1969] [cursor=pointer]
+            - row [ref=f1e1973]:
+              - cell "аавав Поволжье" [ref=f1e1974]:
+                - strong [ref=f1e1975]: аавав
+                - generic [ref=f1e1976]: Поволжье
+              - cell "0 0 из 0" [ref=f1e1977]:
+                - generic [ref=f1e1978]: "0"
+                - generic [ref=f1e1992]: "0"
+                - generic [ref=f1e1996]: из 0
+              - cell "В процессе" [ref=f1e1997]
+              - cell "04.12.2026, 20:27" [ref=f1e1999]
+              - button "Удалить результат игрока аавав" [ref=f1e2000] [cursor=pointer]
+            - row [ref=f1e2004]:
+              - cell "Милка Северо-Запад" [ref=f1e2005]:
+                - strong [ref=f1e2006]: Милка
+                - generic [ref=f1e2007]: Северо-Запад
+              - cell "7 2 из 9" [ref=f1e2008]:
+                - generic [ref=f1e2009]: "7"
+                - generic [ref=f1e2023]: "2"
+                - generic [ref=f1e2027]: из 9
+              - cell "Завершена" [ref=f1e2028]
+              - cell "04.12.2026, 20:25" [ref=f1e2030]
+              - button "Удалить результат игрока Милка" [ref=f1e2031] [cursor=pointer]
+            - row [ref=f1e2035]:
+              - cell "Милочка Юг" [ref=f1e2036]:
+                - strong [ref=f1e2037]: Милочка
+                - generic [ref=f1e2038]: Юг
+              - cell "0 0 из 0" [ref=f1e2039]:
+                - generic [ref=f1e2040]: "0"
+                - generic [ref=f1e2054]: "0"
+                - generic [ref=f1e2058]: из 0
+              - cell "В процессе" [ref=f1e2059]
+              - cell "04.12.2026, 20:22" [ref=f1e2061]
+              - button "Удалить результат игрока Милочка" [ref=f1e2062] [cursor=pointer]
+            - row [ref=f1e2066]:
+              - cell "Кристина Тахалькова Поволжье" [ref=f1e2067]:
+                - strong [ref=f1e2068]: Кристина Тахалькова
+                - generic [ref=f1e2069]: Поволжье
+              - cell "3 0 из 3" [ref=f1e2070]:
+                - generic [ref=f1e2071]: "3"
+                - generic [ref=f1e2085]: "0"
+                - generic [ref=f1e2089]: из 3
+              - cell "В процессе" [ref=f1e2090]
+              - cell "04.12.2026, 20:21" [ref=f1e2092]
+              - button "Удалить результат игрока Кристина Тахалькова" [ref=f1e2093] [cursor=pointer]
+            - row [ref=f1e2097]:
+              - cell "Екатерина Рысакова Поволжье" [ref=f1e2098]:
+                - strong [ref=f1e2099]: Екатерина Рысакова
+                - generic [ref=f1e2100]: Поволжье
+              - cell "0 1 из 1" [ref=f1e2101]:
+                - generic [ref=f1e2102]: "0"
+                - generic [ref=f1e2116]: "1"
+                - generic [ref=f1e2120]: из 1
+              - cell "В процессе" [ref=f1e2121]
+              - cell "04.12.2026, 20:20" [ref=f1e2123]
+              - button "Удалить результат игрока Екатерина Рысакова" [ref=f1e2124] [cursor=pointer]
+            - row [ref=f1e2128]:
+              - cell "Екатерина Рысакова Поволжье" [ref=f1e2129]:
+                - strong [ref=f1e2130]: Екатерина Рысакова
+                - generic [ref=f1e2131]: Поволжье
+              - cell "1 1 из 2" [ref=f1e2132]:
+                - generic [ref=f1e2133]: "1"
+                - generic [ref=f1e2147]: "1"
+                - generic [ref=f1e2151]: из 2
+              - cell "Завершена" [ref=f1e2152]
+              - cell "04.12.2026, 20:20" [ref=f1e2154]
+              - button "Удалить результат игрока Екатерина Рысакова" [ref=f1e2155] [cursor=pointer]
+            - row [ref=f1e2159]:
+              - cell "Екатерина Рысакова Поволжье" [ref=f1e2160]:
+                - strong [ref=f1e2161]: Екатерина Рысакова
+                - generic [ref=f1e2162]: Поволжье
+              - cell "0 1 из 1" [ref=f1e2163]:
+                - generic [ref=f1e2164]: "0"
+                - generic [ref=f1e2178]: "1"
+                - generic [ref=f1e2182]: из 1
+              - cell "Завершена" [ref=f1e2183]
+              - cell "04.12.2026, 20:19" [ref=f1e2185]
+              - button "Удалить результат игрока Екатерина Рысакова" [ref=f1e2186] [cursor=pointer]
+            - row [ref=f1e2190]:
+              - cell "Кристина Тахалькова Поволжье" [ref=f1e2191]:
+                - strong [ref=f1e2192]: Кристина Тахалькова
+                - generic [ref=f1e2193]: Поволжье
+              - cell "1 0 из 1" [ref=f1e2194]:
+                - generic [ref=f1e2195]: "1"
+                - generic [ref=f1e2209]: "0"
+                - generic [ref=f1e2213]: из 1
+              - cell "Завершена" [ref=f1e2214]
+              - cell "04.12.2026, 20:21" [ref=f1e2216]
+              - button "Удалить результат игрока Кристина Тахалькова" [ref=f1e2217] [cursor=pointer]
+            - row [ref=f1e2221]:
+              - cell "Кристина Тахалькова Поволжье" [ref=f1e2222]:
+                - strong [ref=f1e2223]: Кристина Тахалькова
+                - generic [ref=f1e2224]: Поволжье
+              - cell "0 1 из 1" [ref=f1e2225]:
+                - generic [ref=f1e2226]: "0"
+                - generic [ref=f1e2240]: "1"
+                - generic [ref=f1e2244]: из 1
+              - cell "Завершена" [ref=f1e2245]
+              - cell "04.12.2026, 20:16" [ref=f1e2247]
+              - button "Удалить результат игрока Кристина Тахалькова" [ref=f1e2248] [cursor=pointer]
+            - row [ref=f1e2252]:
+              - cell "Кристина Тахалькова Поволжье" [ref=f1e2253]:
+                - strong [ref=f1e2254]: Кристина Тахалькова
+                - generic [ref=f1e2255]: Поволжье
+              - cell "0 1 из 1" [ref=f1e2256]:
+                - generic [ref=f1e2257]: "0"
+                - generic [ref=f1e2271]: "1"
+                - generic [ref=f1e2275]: из 1
+              - cell "Завершена" [ref=f1e2276]
+              - cell "04.12.2026, 20:15" [ref=f1e2278]
+              - button "Удалить результат игрока Кристина Тахалькова" [ref=f1e2279] [cursor=pointer]
+            - row [ref=f1e2283]:
+              - cell "Кристина Тахалькова Поволжье" [ref=f1e2284]:
+                - strong [ref=f1e2285]: Кристина Тахалькова
+                - generic [ref=f1e2286]: Поволжье
+              - cell "1 0 из 1" [ref=f1e2287]:
+                - generic [ref=f1e2288]: "1"
+                - generic [ref=f1e2302]: "0"
+                - generic [ref=f1e2306]: из 1
+              - cell "Завершена" [ref=f1e2307]
+              - cell "04.12.2026, 20:13" [ref=f1e2309]
+              - button "Удалить результат игрока Кристина Тахалькова" [ref=f1e2310] [cursor=pointer]
+            - row [ref=f1e2314]:
+              - cell "Милочка Юг" [ref=f1e2315]:
+                - strong [ref=f1e2316]: Милочка
+                - generic [ref=f1e2317]: Юг
+              - cell "3 6 из 9" [ref=f1e2318]:
+                - generic [ref=f1e2319]: "3"
+                - generic [ref=f1e2333]: "6"
+                - generic [ref=f1e2337]: из 9
+              - cell "Завершена" [ref=f1e2338]
+              - cell "04.12.2026, 18:58" [ref=f1e2340]
+              - button "Удалить результат игрока Милочка" [ref=f1e2341] [cursor=pointer]
+            - row [ref=f1e2345]:
+              - cell "Посевина Ольга Юг" [ref=f1e2346]:
+                - strong [ref=f1e2347]: Посевина Ольга
+                - generic [ref=f1e2348]: Юг
+              - cell "2 7 из 9" [ref=f1e2349]:
+                - generic [ref=f1e2350]: "2"
+                - generic [ref=f1e2364]: "7"
+                - generic [ref=f1e2368]: из 9
+              - cell "Завершена" [ref=f1e2369]
+              - cell "04.12.2026, 18:47" [ref=f1e2371]
+              - button "Удалить результат игрока Посевина Ольга" [ref=f1e2372] [cursor=pointer]
+  - region "Notifications alt+T"

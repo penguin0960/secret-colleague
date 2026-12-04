@@ -1,0 +1,24 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e426]:
+    - banner [ref=f1e427]:
+      - link "Угадай коллегу — на главную" [ref=f1e428] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e442]: Угадай коллегу
+      - link "Вернуться к игре" [ref=f1e443] [cursor=pointer]:
+        - /url: /
+    - main [ref=f1e444]:
+      - generic [ref=f1e445]:
+        - generic [ref=f1e446]: Только для организатора
+        - heading "Пульт зимнего волшебства" [level=1] [ref=f1e451]: Пультзимнего волшебства
+        - paragraph [ref=f1e452]: Добавляйте коллег, следите за фотографиями и поддерживайте порядок в Зале зимней славы.
+      - generic [ref=f1e453]:
+        - generic [ref=f1e454]: Защищённый вход
+        - heading "Пароль администратора" [level=2] [ref=f1e455]
+        - paragraph [ref=f1e456]: После входа доступ сохранится в этом браузере на 8 часов.
+        - generic [ref=f1e457]:
+          - generic [ref=f1e458]: Пароль
+          - generic [ref=f1e459]:
+            - textbox "Пароль" [active] [ref=f1e460]
+            - button "Показать пароль" [ref=f1e461] [cursor=pointer]
+          - button "Войти в админку" [ref=f1e465] [cursor=pointer]
+  - region "Notifications alt+T"

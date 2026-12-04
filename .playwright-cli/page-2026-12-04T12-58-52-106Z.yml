@@ -1,0 +1,241 @@
+- generic:
+  - generic:
+    - generic [aria-hidden]:
+      - banner:
+        - link:
+          - /url: /
+          - generic: Угадай коллегу
+        - link:
+          - /url: /
+          - text: Вернуться к игре
+      - main:
+        - generic:
+          - generic:
+            - generic: Панель организатора
+            - heading [level=1]: Новогодняя мастерская
+            - paragraph: Управление фотографиями, играми и рейтингом.
+          - generic:
+            - generic:
+              - generic: Фотографий в базе
+              - strong: 35/200
+            - button: Выйти
+        - tablist:
+          - tab: Фотографии
+          - tab [selected]: Игроки и результаты
+        - generic:
+          - tabpanel:
+            - region:
+              - generic:
+                - generic:
+                  - generic: История игр
+                  - heading [level=2]: Игроки и результаты
+                - generic: "Показано записей: 15 из 15"
+              - group:
+                - button [pressed]:
+                  - text: Все
+                  - generic: "15"
+                - button:
+                  - text: Юг
+                  - generic: "4"
+                - button:
+                  - text: Поволжье
+                  - generic: "9"
+                - button:
+                  - text: Северо-Запад
+                  - generic: "2"
+              - table:
+                - row:
+                  - columnheader: Игрок
+                  - columnheader: Результат
+                  - columnheader: Статус
+                  - columnheader: Дата
+                  - generic: Действия
+                - row:
+                  - cell:
+                    - strong: Тест Вёрстки 0457
+                    - generic: Юг
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:57
+                  - button
+                - row:
+                  - cell:
+                    - strong: ва
+                    - generic: Северо-Запад
+                  - cell:
+                    - generic: "0"
+                    - generic: "0"
+                    - generic: из 0
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:35
+                  - button
+                - row:
+                  - cell:
+                    - strong: аавав
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "0"
+                    - generic: из 0
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:27
+                  - button
+                - row:
+                  - cell:
+                    - strong: Милка
+                    - generic: Северо-Запад
+                  - cell:
+                    - generic: "7"
+                    - generic: "2"
+                    - generic: из 9
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:25
+                  - button
+                - row:
+                  - cell:
+                    - strong: Милочка
+                    - generic: Юг
+                  - cell:
+                    - generic: "0"
+                    - generic: "0"
+                    - generic: из 0
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:22
+                  - button
+                - row:
+                  - cell:
+                    - strong: Кристина Тахалькова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "3"
+                    - generic: "0"
+                    - generic: из 3
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:21
+                  - button
+                - row:
+                  - cell:
+                    - strong: Екатерина Рысакова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 20:20
+                  - button
+                - row:
+                  - cell:
+                    - strong: Екатерина Рысакова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "1"
+                    - generic: "1"
+                    - generic: из 2
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:20
+                  - button
+                - row:
+                  - cell:
+                    - strong: Екатерина Рысакова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:19
+                  - button
+                - row:
+                  - cell:
+                    - strong: Кристина Тахалькова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "1"
+                    - generic: "0"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:21
+                  - button
+                - row:
+                  - cell:
+                    - strong: Кристина Тахалькова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:16
+                  - button
+                - row:
+                  - cell:
+                    - strong: Кристина Тахалькова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:15
+                  - button
+                - row:
+                  - cell:
+                    - strong: Кристина Тахалькова
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "1"
+                    - generic: "0"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 20:13
+                  - button
+                - row:
+                  - cell:
+                    - strong: Милочка
+                    - generic: Юг
+                  - cell:
+                    - generic: "3"
+                    - generic: "6"
+                    - generic: из 9
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 18:58
+                  - button
+                - row:
+                  - cell:
+                    - strong: Посевина Ольга
+                    - generic: Юг
+                  - cell:
+                    - generic: "2"
+                    - generic: "7"
+                    - generic: из 9
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 18:47
+                  - button
+    - region "Notifications alt+T"
+  - dialog [ref=f1e2377]:
+    - generic [ref=f1e2378]:
+      - heading "Удалить запись игрока?" [level=2] [ref=f1e2379]
+      - paragraph [ref=f1e2380]: Результат исчезнет из турнирной таблицы. Это действие нельзя отменить.
+    - generic [ref=f1e2381]:
+      - button "Отмена" [active] [ref=f1e2382] [cursor=pointer]
+      - button "Удалить" [ref=f1e2383] [cursor=pointer]
+    - button "Закрыть" [ref=f1e2387] [cursor=pointer]
