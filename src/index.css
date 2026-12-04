@@ -760,37 +760,11 @@ input:focus { border-color: var(--ice); background: rgb(5 6 15 / 0.58); box-shad
   color: var(--silver) !important;
   font-size: clamp(15px, 1.5vw, 18px) !important;
   line-height: 1.7;
-  text-align: left;
+  text-align: center;
   overflow-wrap: break-word;
 }
 .welcome-copy span { display: block; }
-.welcome-audio { display: flex; justify-content: center; margin-top: 24px; }
-.welcome-music-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  min-width: min(100%, 320px);
-  min-height: 60px;
-  padding: 10px 16px;
-  border: 1px solid rgb(127 211 255 / 0.3);
-  border-radius: 16px;
-  background: rgb(127 211 255 / 0.07);
-  color: var(--ice);
-  text-align: left;
-  transition: border-color 180ms, background 180ms, transform 180ms ease-out;
-}
-.welcome-music-button:hover:not(:disabled) { border-color: rgb(127 211 255 / 0.62); background: rgb(127 211 255 / 0.12); transform: translateY(-1px); }
-.welcome-music-button:active:not(:disabled) { transform: translateY(1px); }
-.welcome-music-button > svg { flex: 0 0 auto; }
-.welcome-music-copy { display: grid; min-width: 0; gap: 1px; }
-.welcome-music-copy strong { color: var(--white); font-size: 13px; line-height: 1.4; }
-.welcome-music-copy small { color: var(--text-muted); font-size: 12px; line-height: 1.4; }
-.welcome-music-bars { display: flex; align-items: center; justify-content: center; gap: 3px; width: 27px; height: 24px; margin-left: auto; }
-.welcome-music-bars i { display: block; width: 3px; height: 5px; border-radius: 99px; background: var(--ice); opacity: 0.5; transform-origin: center; }
-.welcome-music-button.is-playing .welcome-music-bars i { opacity: 1; animation: music-bar 700ms ease-in-out infinite alternate; }
-.welcome-music-button.is-playing .welcome-music-bars i:nth-child(2) { animation-delay: -420ms; }
-.welcome-music-button.is-playing .welcome-music-bars i:nth-child(3) { animation-delay: -180ms; }
-.welcome-music-button.is-playing .welcome-music-bars i:nth-child(4) { animation-delay: -540ms; }
+.welcome-copy .welcome-lead { color: var(--white); font-weight: 800; }
 .welcome-button { min-height: 54px; margin: 28px auto 0; padding: 14px 28px; font-size: 15px; }
 .welcome-dialog > [data-slot="dialog-close"] {
   position: fixed;
@@ -810,7 +784,6 @@ input:focus { border-color: var(--ice); background: rgb(5 6 15 / 0.58); box-shad
 @media (max-width: 559px) {
   .welcome-card { padding: 28px 22px; border-radius: 24px; }
   .welcome-emblem { width: 58px; height: 58px; }
-  .welcome-music-button { width: 100%; min-width: 0; }
   .welcome-button { width: 100%; }
 }
 .winter-dialog {
@@ -1046,10 +1019,6 @@ input:focus { border-color: var(--ice); background: rgb(5 6 15 / 0.58); box-shad
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
-@keyframes music-bar {
-  from { transform: scaleY(0.7); }
-  to { transform: scaleY(3.6); }
-}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
