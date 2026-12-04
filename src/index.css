@@ -205,8 +205,12 @@
   margin: 0 auto;
   padding: calc(18px + env(safe-area-inset-top)) 20px 18px;
 }
-.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--white); text-decoration: none; font-family: var(--font-display); font-size: 11px; font-weight: 600; letter-spacing: -0.03em; }
-.brand svg { flex: 0 0 auto; color: var(--ice); filter: drop-shadow(0 0 8px rgb(127 211 255 / 0.5)); }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px; color: var(--white); text-decoration: none; font-family: var(--font-display); font-size: 11px; font-weight: 600; letter-spacing: -0.03em; }
+.brand > svg { flex: 0 0 auto; color: var(--ice); filter: drop-shadow(0 0 8px rgb(127 211 255 / 0.5)); }
+.brand-copy { display: grid; min-width: 0; gap: 3px; }
+.brand-title { line-height: 1.15; white-space: nowrap; }
+.brand-signature { display: flex; align-items: center; min-width: 0; gap: 4px; color: var(--text-muted); font-family: var(--font-body); font-size: 9px; font-weight: 500; line-height: 1.35; letter-spacing: 0; overflow-wrap: break-word; }
+.brand-signature svg { flex: 0 0 auto; width: 11px; height: 11px; color: var(--berry); fill: rgb(226 59 90 / 0.18); }
 .header-link { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 8px 12px; border: 1px solid var(--glass-border); border-radius: 999px; background: rgb(186 214 247 / 0.045); color: var(--text-muted); font-size: 12px; font-weight: 750; text-decoration: none; backdrop-filter: blur(12px); transition: color 180ms, border-color 180ms, background 180ms; }
 .header-link:hover { border-color: rgb(127 211 255 / 0.45); background: rgb(127 211 255 / 0.08); color: var(--ice); }
 

@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { Snowflake } from "lucide-react";
+import { Heart, Snowflake } from "lucide-react";
 import { Link } from "react-router";
 
 type SnowParticle = {
@@ -171,7 +171,13 @@ export function SiteHeader({ admin = false }: { admin?: boolean }) {
     <header className="site-header">
       <Link to="/" className="brand" aria-label="Угадай коллегу — на главную">
         <Snowflake size={26} aria-hidden="true" />
-        <span>Угадай коллегу</span>
+        <span className="brand-copy">
+          <span className="brand-title">Угадай коллегу</span>
+          <span className="brand-signature">
+            Создано HR-командой Mango Office с любовью
+            <Heart aria-hidden="true" />
+          </span>
+        </span>
       </Link>
       <Link to={admin ? "/" : "/admin"} className="header-link">
         {admin ? "Вернуться к игре" : "Для организатора"}
