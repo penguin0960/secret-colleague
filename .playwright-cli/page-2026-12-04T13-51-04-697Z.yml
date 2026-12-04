@@ -1,0 +1,55 @@
+- generic [ref=e29]:
+  - generic [ref=e855]:
+    - banner [ref=e856]:
+      - link "Угадай коллегу — на главную" [ref=e857] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e871]:
+          - generic [ref=e872]: Угадай коллегу
+          - generic [ref=e873]: Создано HR-командой Mango Office с любовью
+      - link "Для организатора" [ref=e876] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=e877]:
+      - generic [ref=e878]:
+        - generic [ref=e879]: Новогодняя командная игра
+        - heading "Угадай коллегу" [level=1] [ref=e883]: Угадайколлегу
+        - paragraph [ref=e884]: Узнаёте команду не только по переписке? Проверим. Один портрет, одно имя — и немного зимнего волшебства.
+        - generic [ref=e885]: Верный ответ — снежинка. Ошибка — шишка.
+      - region [ref=e900]:
+        - generic [ref=e901]: Начнём знакомство
+        - heading "Как вас зовут?" [level=2] [ref=e902]
+        - paragraph [ref=e903]: Регистрация не нужна. Сохраним имя, прогресс и результат.
+        - generic [ref=e904]:
+          - generic [ref=e905]:
+            - textbox "Имя и фамилия" [ref=e906]:
+              - /placeholder: " "
+              - text: Игрок Региона 0449
+            - generic: Имя и фамилия
+          - generic [ref=e907]: Можно вводить без учёта регистра и лишних пробелов.
+          - group "Ваш регион" [ref=e908]:
+            - generic [ref=e913]:
+              - generic [ref=e914] [cursor=pointer]:
+                - radio "Юг" [ref=e915]
+                - text: Юг
+              - generic [ref=e916] [cursor=pointer]:
+                - radio "Поволжье" [ref=e917]
+                - text: Поволжье
+              - generic [ref=e918] [cursor=pointer]:
+                - radio "Северо-Запад" [ref=e919]
+                - text: Северо-Запад
+              - generic [ref=e920] [cursor=pointer]:
+                - radio "Урал" [ref=e921]
+                - text: Урал
+              - generic [ref=e922] [cursor=pointer]:
+                - radio "Сибирь" [ref=e923]
+                - text: Сибирь
+              - generic [ref=e924] [cursor=pointer]:
+                - radio "Центр" [checked] [active] [ref=e925]
+                - text: Центр
+            - generic [ref=e926]: Покажем фотографии коллег только из этого региона.
+          - button "Начать игру" [ref=e927] [cursor=pointer]
+        - link "Зал зимней славы Посмотреть рейтинг без игры" [ref=e943] [cursor=pointer]:
+          - /url: /hall-of-fame
+          - generic [ref=e950]:
+            - strong [ref=e951]: Зал зимней славы
+            - generic [ref=e952]: Посмотреть рейтинг без игры
+  - region "Notifications alt+T"

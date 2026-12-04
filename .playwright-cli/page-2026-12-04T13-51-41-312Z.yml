@@ -1,0 +1,120 @@
+- generic:
+  - generic:
+    - generic [aria-hidden]:
+      - banner:
+        - link:
+          - /url: /
+          - generic:
+            - generic: Угадай коллегу
+            - generic: Создано HR-командой Mango Office с любовью
+        - link:
+          - /url: /
+          - text: Вернуться к игре
+      - main:
+        - generic:
+          - generic:
+            - generic: Панель организатора
+            - heading [level=1]: Новогодняя мастерская
+            - paragraph: Управление фотографиями, играми и рейтингом.
+          - generic:
+            - generic:
+              - generic: Фотографий в базе
+              - strong: 36/200
+            - button: Выйти
+        - tablist:
+          - tab: Фотографии
+          - tab [selected]: Игроки и результаты
+        - generic:
+          - tabpanel:
+            - region:
+              - generic:
+                - generic:
+                  - generic: История игр
+                  - heading [level=2]: Игроки и результаты
+                - generic: "Показано записей: 4 из 4"
+              - group:
+                - button [pressed]:
+                  - text: Все
+                  - generic: "4"
+                - button:
+                  - text: Юг
+                  - generic: "1"
+                - button:
+                  - text: Поволжье
+                  - generic: "1"
+                - button:
+                  - text: Северо-Запад
+                  - generic: "1"
+                - button:
+                  - text: Урал
+                  - generic: "0"
+                - button:
+                  - text: Сибирь
+                  - generic: "0"
+                - button:
+                  - text: Центр
+                  - generic: "1"
+              - table:
+                - row:
+                  - columnheader: Игрок
+                  - columnheader: Результат
+                  - columnheader: Статус
+                  - columnheader: Дата
+                  - generic: Действия
+                - row:
+                  - cell:
+                    - strong: Игрок Региона 0449
+                    - generic: Центр
+                  - cell:
+                    - generic: "1"
+                    - generic: "0"
+                    - generic: из 1
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 21:51
+                  - button
+                - row:
+                  - cell:
+                    - strong: Тест2
+                    - generic: Северо-Запад
+                  - cell:
+                    - generic: "0"
+                    - generic: "1"
+                    - generic: из 1
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 21:48
+                  - button
+                - row:
+                  - cell:
+                    - strong: Тест
+                    - generic: Поволжье
+                  - cell:
+                    - generic: "0"
+                    - generic: "3"
+                    - generic: из 3
+                  - cell:
+                    - generic: В процессе
+                  - cell: 04.12.2026, 21:42
+                  - button
+                - row:
+                  - cell:
+                    - strong: Рома Посевин
+                    - generic: Юг
+                  - cell:
+                    - generic: "0"
+                    - generic: "10"
+                    - generic: из 10
+                  - cell:
+                    - generic: Завершена
+                  - cell: 04.12.2026, 21:40
+                  - button
+    - region "Notifications alt+T"
+  - dialog [ref=e1980]:
+    - generic [ref=e1981]:
+      - heading "Удалить запись игрока?" [level=2] [ref=e1982]
+      - paragraph [ref=e1983]: Результат исчезнет из турнирной таблицы. Это действие нельзя отменить.
+    - generic [ref=e1984]:
+      - button "Отмена" [active] [ref=e1985] [cursor=pointer]
+      - button "Удалить" [ref=e1986] [cursor=pointer]
+    - button "Закрыть" [ref=e1990] [cursor=pointer]

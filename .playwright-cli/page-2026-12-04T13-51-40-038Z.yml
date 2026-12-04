@@ -1,0 +1,105 @@
+- generic [ref=e29]:
+  - generic [ref=e1166]:
+    - banner [ref=e1167]:
+      - link "Угадай коллегу — на главную" [ref=e1168] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e1182]:
+          - generic [ref=e1183]: Угадай коллегу
+          - generic [ref=e1184]: Создано HR-командой Mango Office с любовью
+      - link "Вернуться к игре" [ref=e1187] [cursor=pointer]:
+        - /url: /
+    - main [ref=e1188]:
+      - generic [ref=e1189]:
+        - generic [ref=e1190]:
+          - generic [ref=e1191]: Панель организатора
+          - heading "Новогодняя мастерская" [level=1] [ref=e1192]
+          - paragraph [ref=e1193]: Управление фотографиями, играми и рейтингом.
+        - generic [ref=e1194]:
+          - generic [ref=e1195]:
+            - generic [ref=e1201]: Фотографий в базе
+            - strong [ref=e1202]: 36/200
+          - button "Выйти" [ref=e1203] [cursor=pointer]
+      - tablist "Разделы админки" [ref=e1207]:
+        - tab "Фотографии" [ref=e1208] [cursor=pointer]
+        - tab "Игроки и результаты" [active] [selected] [ref=e1214] [cursor=pointer]
+      - tabpanel "Игроки и результаты" [ref=e1826]:
+        - region [ref=e1827]:
+          - generic [ref=e1828]:
+            - generic [ref=e1829]:
+              - generic [ref=e1830]: История игр
+              - heading "Игроки и результаты" [level=2] [ref=e1831]
+            - generic [ref=e1832]: "Показано записей: 4 из 4"
+          - group "Фильтр результатов по региону" [ref=e1833]:
+            - button "Все 4" [pressed] [ref=e1834] [cursor=pointer]:
+              - text: Все
+              - generic [ref=e1835]: "4"
+            - button "Юг 1" [ref=e1836] [cursor=pointer]:
+              - text: Юг
+              - generic [ref=e1837]: "1"
+            - button "Поволжье 1" [ref=e1838] [cursor=pointer]:
+              - text: Поволжье
+              - generic [ref=e1839]: "1"
+            - button "Северо-Запад 1" [ref=e1840] [cursor=pointer]:
+              - text: Северо-Запад
+              - generic [ref=e1841]: "1"
+            - button "Урал 0" [ref=e1842] [cursor=pointer]:
+              - text: Урал
+              - generic [ref=e1843]: "0"
+            - button "Сибирь 0" [ref=e1844] [cursor=pointer]:
+              - text: Сибирь
+              - generic [ref=e1845]: "0"
+            - button "Центр 1" [ref=e1846] [cursor=pointer]:
+              - text: Центр
+              - generic [ref=e1847]: "1"
+          - table "Игроки и результаты" [ref=e1848]:
+            - row "Игрок Результат Статус Дата Действия" [ref=e1849]:
+              - columnheader "Игрок" [ref=e1850]
+              - columnheader "Результат" [ref=e1851]
+              - columnheader "Статус" [ref=e1852]
+              - columnheader "Дата" [ref=e1853]
+              - columnheader "Действия"
+            - row [ref=e1855]:
+              - cell "Игрок Региона 0449 Центр" [ref=e1856]:
+                - strong [ref=e1857]: Игрок Региона 0449
+                - generic [ref=e1858]: Центр
+              - cell "1 0 из 1" [ref=e1859]:
+                - generic [ref=e1860]: "1"
+                - generic [ref=e1874]: "0"
+                - generic [ref=e1878]: из 1
+              - cell "Завершена" [ref=e1879]
+              - cell "04.12.2026, 21:51" [ref=e1881]
+              - button "Удалить результат игрока Игрок Региона 0449" [ref=e1882] [cursor=pointer]
+            - row [ref=e1886]:
+              - cell "Тест2 Северо-Запад" [ref=e1887]:
+                - strong [ref=e1888]: Тест2
+                - generic [ref=e1889]: Северо-Запад
+              - cell "0 1 из 1" [ref=e1890]:
+                - generic [ref=e1891]: "0"
+                - generic [ref=e1905]: "1"
+                - generic [ref=e1909]: из 1
+              - cell "В процессе" [ref=e1910]
+              - cell "04.12.2026, 21:48" [ref=e1912]
+              - button "Удалить результат игрока Тест2" [ref=e1913] [cursor=pointer]
+            - row [ref=e1917]:
+              - cell "Тест Поволжье" [ref=e1918]:
+                - strong [ref=e1919]: Тест
+                - generic [ref=e1920]: Поволжье
+              - cell "0 3 из 3" [ref=e1921]:
+                - generic [ref=e1922]: "0"
+                - generic [ref=e1936]: "3"
+                - generic [ref=e1940]: из 3
+              - cell "В процессе" [ref=e1941]
+              - cell "04.12.2026, 21:42" [ref=e1943]
+              - button "Удалить результат игрока Тест" [ref=e1944] [cursor=pointer]
+            - row [ref=e1948]:
+              - cell "Рома Посевин Юг" [ref=e1949]:
+                - strong [ref=e1950]: Рома Посевин
+                - generic [ref=e1951]: Юг
+              - cell "0 10 из 10" [ref=e1952]:
+                - generic [ref=e1953]: "0"
+                - generic [ref=e1967]: "10"
+                - generic [ref=e1971]: из 10
+              - cell "Завершена" [ref=e1972]
+              - cell "04.12.2026, 21:40" [ref=e1974]
+              - button "Удалить результат игрока Рома Посевин" [ref=e1975] [cursor=pointer]
+  - region "Notifications alt+T"

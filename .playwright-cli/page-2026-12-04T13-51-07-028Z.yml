@@ -1,0 +1,41 @@
+- generic [ref=e29]:
+  - generic [ref=e855]:
+    - banner [ref=e856]:
+      - link "Угадай коллегу — на главную" [ref=e857] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e871]:
+          - generic [ref=e872]: Угадай коллегу
+          - generic [ref=e873]: Создано HR-командой Mango Office с любовью
+      - link "Для организатора" [ref=e876] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=e877]:
+      - generic [ref=e955]:
+        - generic [ref=e956]:
+          - generic [ref=e957]:
+            - generic [ref=e958]: Играет Игрок Региона 0449
+            - generic [ref=e959]: Центр
+          - generic [ref=e963]: Фотография 1 из 1
+        - timer "Время игры" [ref=e964]:
+          - generic [ref=e968]: 00:00
+        - generic [ref=e969]:
+          - 'generic "Снежинки: 0" [ref=e970]':
+            - generic [ref=e985]: Снежинки
+            - strong [ref=e986]: "0"
+          - 'generic "Шишки: 0" [ref=e987]':
+            - generic [ref=e992]: Шишки
+            - strong [ref=e993]: "0"
+      - generic [ref=e997]:
+        - region "Фотография коллеги" [ref=e998]:
+          - img "Коллега, которого нужно узнать" [ref=e1000]
+          - generic [ref=e1001]: Кто в кадре?
+        - region [ref=e1002]:
+          - generic [ref=e1003]: Ваш вариант
+          - heading "Кто этот замечательный человек?" [level=1] [ref=e1004]: Кто этотзамечательный человек?
+          - paragraph [ref=e1005]: "Введи фамилию коллеги, желательно - без ошибок (:"
+          - generic [ref=e1006]:
+            - generic [ref=e1007]: Фамилия коллеги
+            - textbox "Фамилия коллеги" [active] [ref=e1008]:
+              - /placeholder: Например, Петров
+            - button "Ответить" [disabled] [ref=e1009]
+          - button "Сменить игрока" [ref=e1015] [cursor=pointer]
+  - region "Notifications alt+T"

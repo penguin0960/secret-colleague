@@ -2,13 +2,16 @@ import { z } from "zod";
 
 export * from "./errors";
 
-export const REGIONS = ["south", "volga", "northwest"] as const;
+export const REGIONS = ["south", "volga", "northwest", "ural", "siberia", "center"] as const;
 export type Region = (typeof REGIONS)[number];
 
 export const REGION_LABELS: Record<Region, string> = {
   south: "Юг",
   volga: "Поволжье",
   northwest: "Северо-Запад",
+  ural: "Урал",
+  siberia: "Сибирь",
+  center: "Центр",
 };
 
 export const regionSchema = z.enum(REGIONS);

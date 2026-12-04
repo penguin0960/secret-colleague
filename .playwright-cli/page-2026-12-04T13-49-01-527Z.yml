@@ -1,0 +1,57 @@
+- generic [ref=e29]:
+  - generic [ref=e30]:
+    - banner [ref=e31]:
+      - link "Угадай коллегу — на главную" [ref=e32] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e46]:
+          - generic [ref=e47]: Угадай коллегу
+          - generic [ref=e48]: Создано HR-командой Mango Office с любовью
+      - link "Для организатора" [ref=e51] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - link "На главную" [ref=e54] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e57]: Открыто для всех
+        - heading "Зал зимней славы" [level=1] [ref=e61]: Залзимней славы
+        - paragraph [ref=e62]: Результаты коллег, которые уже прошли игру. Чтобы посмотреть рейтинг, входить и угадывать коллег не нужно.
+      - region [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: Рейтинг команды
+            - heading "Лучшие результаты" [level=2] [ref=e67]
+          - generic [ref=e68]: Без входа и игры
+        - group "Фильтр рейтинга по региону" [ref=e75]:
+          - button "Все регионы 1" [pressed] [ref=e76] [cursor=pointer]:
+            - text: Все регионы
+            - generic [ref=e77]: "1"
+          - button "Юг 1" [ref=e78] [cursor=pointer]:
+            - text: Юг
+            - generic [ref=e79]: "1"
+          - button "Поволжье 0" [ref=e80] [cursor=pointer]:
+            - text: Поволжье
+            - generic [ref=e81]: "0"
+          - button "Северо-Запад 0" [ref=e82] [cursor=pointer]:
+            - text: Северо-Запад
+            - generic [ref=e83]: "0"
+          - button "Урал 0" [ref=e84] [cursor=pointer]:
+            - text: Урал
+            - generic [ref=e85]: "0"
+          - button "Сибирь 0" [ref=e86] [cursor=pointer]:
+            - text: Сибирь
+            - generic [ref=e87]: "0"
+          - button "Центр 0" [ref=e88] [cursor=pointer]:
+            - text: Центр
+            - generic [ref=e89]: "0"
+        - list "Первые три места" [ref=e91]:
+          - listitem [ref=e92]:
+            - generic [ref=e98]: "01"
+            - strong [ref=e102]: Рома Посевин
+            - generic [ref=e103]: Юг
+            - generic "0 снежинок, 10 шишек" [ref=e104]:
+              - generic [ref=e105]: "0"
+              - generic [ref=e120]: "10"
+            - generic [ref=e125]:
+              - generic [ref=e126]: Детектив года
+              - generic [ref=e127]: Скоростной
+  - region "Notifications alt+T"

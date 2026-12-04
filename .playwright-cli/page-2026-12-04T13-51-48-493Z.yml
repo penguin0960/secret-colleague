@@ -1,0 +1,503 @@
+- generic:
+  - generic:
+    - generic [aria-hidden]:
+      - banner:
+        - link:
+          - /url: /
+          - generic:
+            - generic: Угадай коллегу
+            - generic: Создано HR-командой Mango Office с любовью
+        - link:
+          - /url: /
+          - text: Вернуться к игре
+      - main:
+        - generic:
+          - generic:
+            - generic: Панель организатора
+            - heading [level=1]: Новогодняя мастерская
+            - paragraph: Управление фотографиями, играми и рейтингом.
+          - generic:
+            - generic:
+              - generic: Фотографий в базе
+              - strong: 36/200
+            - button: Выйти
+        - tablist:
+          - tab [selected]: Фотографии
+          - tab: Игроки и результаты
+        - generic:
+          - tabpanel:
+            - region:
+              - generic:
+                - generic:
+                  - generic: Пополнить игру
+                  - heading [level=2]: Добавить фото
+                - generic: JPG, PNG или WebP · до 10 МБ
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Имя и фамилия на фото
+                    - textbox:
+                      - /placeholder: Например, Иван Петров
+                  - group:
+                    - generic: Регион сотрудника
+                    - generic:
+                      - generic:
+                        - radio
+                        - text: Юг
+                      - generic:
+                        - radio
+                        - text: Поволжье
+                      - generic:
+                        - radio
+                        - text: Северо-Запад
+                      - generic:
+                        - radio
+                        - text: Урал
+                      - generic:
+                        - radio
+                        - text: Сибирь
+                      - generic:
+                        - radio
+                        - text: Центр
+                  - generic:
+                    - generic: Изображение
+                    - button
+                    - button:
+                      - generic: Выбрать файл с устройства
+                - button: Добавить фото
+            - region:
+              - generic:
+                - generic:
+                  - generic: База сотрудников
+                  - heading [level=2]: Все фотографии
+              - group:
+                - button [pressed]:
+                  - text: Все
+                  - generic: "36"
+                - button:
+                  - text: Юг
+                  - generic: "10"
+                - button:
+                  - text: Поволжье
+                  - generic: "16"
+                - button:
+                  - text: Северо-Запад
+                  - generic: "9"
+                - button:
+                  - text: Урал
+                  - generic: "0"
+                - button:
+                  - text: Сибирь
+                  - generic: "0"
+                - button:
+                  - text: Центр
+                  - generic: "1"
+              - generic:
+                - checkbox
+                - generic: Выбрать все на странице
+              - generic:
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Тест Региона 0449
+                      - generic: 0.02 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Вика Попова
+                      - generic: 0.19 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Ира Кудрявцева
+                      - generic: 0.30 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Вика Якунина
+                      - generic: 0.53 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Юля Сидорова
+                      - generic: 0.70 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Катя Щербакова
+                      - generic: 0.18 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Оля Ручкина
+                      - generic: 2.61 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Ваня Петров
+                      - generic: 0.39 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Маша Леошина
+                      - generic: 0.33 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Вика Ключникова
+                      - generic: 0.08 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Агеева
+                      - generic: 0.25 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Артем Кибалюк
+                      - generic: 0.09 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Юля Кадяева
+                      - generic: 4.33 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Белинский
+                      - generic: 2.93 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Жанна Журавлева
+                      - generic: 0.06 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Юлиана Алимасова
+                      - generic: 0.21 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Инсаркина
+                      - generic: 0.13 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Катя Димитриева
+                      - generic: 1.64 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Шелехова
+                      - generic: 0.07 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Валерий Ким
+                      - generic: 0.14 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Шпагина
+                      - generic: 0.21 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Русинова
+                      - generic: 0.19 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Серебренникова
+                      - generic: 0.24 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Смирнова
+                      - generic: 2.11 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Саулова
+                      - generic: 1.57 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Полина Климова
+                      - generic: 4.58 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Юля Могиленко
+                      - generic: 0.27 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Эсмира Мамедова
+                      - generic: 3.63 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Ульяна Огородникова
+                      - generic: 0.43 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Анастасия Куликова
+                      - generic: 0.48 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Надежда Куницына
+                      - generic: 0.16 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Карина Петросян
+                      - generic: 0.21 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Софья Артемова
+                      - generic: 0.24 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Максим Антонов
+                      - generic: 2.18 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Валентина Глущенко
+                      - generic: 1.00 МБ
+                    - button
+                - article:
+                  - generic:
+                    - generic:
+                      - checkbox
+                  - generic:
+                    - combobox
+                  - generic:
+                    - generic:
+                      - strong: Кристина Тахалькова
+                      - generic: 0.30 МБ
+                    - button
+    - region "Notifications alt+T"
+  - dialog [ref=e2609]:
+    - generic [ref=e2610]:
+      - heading "Удалить фотографию?" [level=2] [ref=e2611]
+      - paragraph [ref=e2612]: Файлы будут удалены без возможности восстановления. Результаты прошлых игр сохранятся.
+    - generic [ref=e2613]:
+      - button "Отмена" [active] [ref=e2614] [cursor=pointer]
+      - button "Удалить" [ref=e2615] [cursor=pointer]
+    - button "Закрыть" [ref=e2619] [cursor=pointer]

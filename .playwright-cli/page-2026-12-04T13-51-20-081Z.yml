@@ -1,0 +1,78 @@
+- generic [ref=e29]:
+  - generic [ref=e855]:
+    - banner [ref=e856]:
+      - link "Угадай коллегу — на главную" [ref=e857] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e871]:
+          - generic [ref=e872]: Угадай коллегу
+          - generic [ref=e873]: Создано HR-командой Mango Office с любовью
+      - link "Для организатора" [ref=e876] [cursor=pointer]:
+        - /url: /admin
+    - main [ref=e877]:
+      - generic [ref=e1016]:
+        - generic [ref=e1017]:
+          - generic [ref=e1018]: Снежный финиш
+          - heading "Игра окончена!" [level=1] [ref=e1022]: Играокончена!
+          - paragraph [ref=e1023]: Игрок Региона 0449, пусть в новом году будет столько же поводов для радости, сколько снежинок в зимнем небе!
+        - generic "Итоговый результат" [ref=e1024]:
+          - 'generic "Снежинки: 1" [ref=e1025]':
+            - generic [ref=e1040]: Снежинки
+            - strong [ref=e1041]: "1"
+          - 'generic "Шишки: 0" [ref=e1042]':
+            - generic [ref=e1047]: Шишки
+            - strong [ref=e1048]: "0"
+          - generic [ref=e1049]: "Всего фотографий: 1"
+      - region [ref=e1050]:
+        - generic [ref=e1051]:
+          - generic [ref=e1052]:
+            - generic [ref=e1053]: Рейтинг команды
+            - heading "Зал зимней славы" [level=2] [ref=e1054]
+          - button "Сыграть ещё раз" [ref=e1055] [cursor=pointer]
+        - group "Фильтр рейтинга по региону" [ref=e1059]:
+          - button "Все регионы 2" [pressed] [ref=e1060] [cursor=pointer]:
+            - text: Все регионы
+            - generic [ref=e1061]: "2"
+          - button "Юг 1" [ref=e1062] [cursor=pointer]:
+            - text: Юг
+            - generic [ref=e1063]: "1"
+          - button "Поволжье 0" [ref=e1064] [cursor=pointer]:
+            - text: Поволжье
+            - generic [ref=e1065]: "0"
+          - button "Северо-Запад 0" [ref=e1066] [cursor=pointer]:
+            - text: Северо-Запад
+            - generic [ref=e1067]: "0"
+          - button "Урал 0" [ref=e1068] [cursor=pointer]:
+            - text: Урал
+            - generic [ref=e1069]: "0"
+          - button "Сибирь 0" [ref=e1070] [cursor=pointer]:
+            - text: Сибирь
+            - generic [ref=e1071]: "0"
+          - button "Центр 1" [ref=e1072] [cursor=pointer]:
+            - text: Центр
+            - generic [ref=e1073]: "1"
+        - list "Первые три места" [ref=e1075]:
+          - listitem [ref=e1076]:
+            - generic [ref=e1082]: "01"
+            - strong [ref=e1086]: Игрок Региона 0449
+            - generic [ref=e1087]: Центр
+            - generic "1 снежинок, 0 шишек" [ref=e1088]:
+              - generic [ref=e1089]: "1"
+              - generic [ref=e1104]: "0"
+            - generic [ref=e1109]:
+              - generic [ref=e1110]: Детектив года
+              - generic [ref=e1111]: Снайпер
+              - generic [ref=e1112]: Скоростной
+          - listitem [ref=e1113]:
+            - generic [ref=e1114]: "02"
+            - strong [ref=e1122]: Рома Посевин
+            - generic [ref=e1123]: Юг
+            - generic "0 снежинок, 10 шишек" [ref=e1124]:
+              - generic [ref=e1125]: "0"
+              - generic [ref=e1140]: "10"
+            - generic [ref=e1145]: Скоростной
+        - button "Играть другим именем" [ref=e1147] [cursor=pointer]
+    - status [ref=e1148]:
+      - generic [ref=e1163]:
+        - strong [ref=e1164]: Верно! +1 снежинка
+        - generic [ref=e1165]: Отличная память на лица.
+  - region "Notifications alt+T"

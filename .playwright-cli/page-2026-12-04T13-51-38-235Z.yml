@@ -1,0 +1,669 @@
+- generic [ref=e29]:
+  - generic [ref=e1166]:
+    - banner [ref=e1167]:
+      - link "Угадай коллегу — на главную" [ref=e1168] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e1182]:
+          - generic [ref=e1183]: Угадай коллегу
+          - generic [ref=e1184]: Создано HR-командой Mango Office с любовью
+      - link "Вернуться к игре" [ref=e1187] [cursor=pointer]:
+        - /url: /
+    - main [ref=e1188]:
+      - generic [ref=e1189]:
+        - generic [ref=e1190]:
+          - generic [ref=e1191]: Панель организатора
+          - heading "Новогодняя мастерская" [level=1] [ref=e1192]
+          - paragraph [ref=e1193]: Управление фотографиями, играми и рейтингом.
+        - generic [ref=e1194]:
+          - generic [ref=e1195]:
+            - generic [ref=e1201]: Фотографий в базе
+            - strong [ref=e1202]: 36/200
+          - button "Выйти" [ref=e1203] [cursor=pointer]
+      - tablist "Разделы админки" [ref=e1207]:
+        - tab "Фотографии" [selected] [ref=e1208] [cursor=pointer]
+        - tab "Игроки и результаты" [ref=e1214] [cursor=pointer]
+      - tabpanel "Фотографии" [ref=e1222]:
+        - region [ref=e1223]:
+          - generic [ref=e1224]:
+            - generic [ref=e1225]:
+              - generic [ref=e1226]: Пополнить игру
+              - heading "Добавить фото" [level=2] [ref=e1227]
+            - generic [ref=e1228]: JPG, PNG или WebP · до 10 МБ
+          - generic [ref=e1229]:
+            - generic [ref=e1230]:
+              - generic [ref=e1231]:
+                - generic [ref=e1232]: Имя и фамилия на фото
+                - textbox "Имя и фамилия на фото" [ref=e1233]:
+                  - /placeholder: Например, Иван Петров
+              - group "Регион сотрудника" [ref=e1234]:
+                - generic [ref=e1236]:
+                  - generic [ref=e1237] [cursor=pointer]:
+                    - radio "Юг" [ref=e1238]
+                    - text: Юг
+                  - generic [ref=e1239] [cursor=pointer]:
+                    - radio "Поволжье" [ref=e1240]
+                    - text: Поволжье
+                  - generic [ref=e1241] [cursor=pointer]:
+                    - radio "Северо-Запад" [ref=e1242]
+                    - text: Северо-Запад
+                  - generic [ref=e1243] [cursor=pointer]:
+                    - radio "Урал" [ref=e1244]
+                    - text: Урал
+                  - generic [ref=e1245] [cursor=pointer]:
+                    - radio "Сибирь" [ref=e1246]
+                    - text: Сибирь
+                  - generic [ref=e1247] [cursor=pointer]:
+                    - radio "Центр" [ref=e1248]
+                    - text: Центр
+              - generic [ref=e1249]:
+                - generic [ref=e1250]: Изображение
+                - button "Изображение" [ref=e1251]
+                - button "Выбрать файл с устройства" [ref=e1252] [cursor=pointer]
+            - button "Добавить фото" [ref=e1258] [cursor=pointer]
+        - region [ref=e1262]:
+          - generic [ref=e1264]:
+            - generic [ref=e1265]: База сотрудников
+            - heading "Все фотографии" [level=2] [ref=e1266]
+          - group "Фильтр фотографий по региону" [ref=e1267]:
+            - button "Все 36" [pressed] [ref=e1268] [cursor=pointer]:
+              - text: Все
+              - generic [ref=e1269]: "36"
+            - button "Юг 10" [ref=e1270] [cursor=pointer]:
+              - text: Юг
+              - generic [ref=e1271]: "10"
+            - button "Поволжье 16" [ref=e1272] [cursor=pointer]:
+              - text: Поволжье
+              - generic [ref=e1273]: "16"
+            - button "Северо-Запад 9" [ref=e1274] [cursor=pointer]:
+              - text: Северо-Запад
+              - generic [ref=e1275]: "9"
+            - button "Урал 0" [ref=e1276] [cursor=pointer]:
+              - text: Урал
+              - generic [ref=e1277]: "0"
+            - button "Сибирь 0" [ref=e1278] [cursor=pointer]:
+              - text: Сибирь
+              - generic [ref=e1279]: "0"
+            - button "Центр 1" [ref=e1280] [cursor=pointer]:
+              - text: Центр
+              - generic [ref=e1281]: "1"
+          - generic [ref=e1282]:
+            - checkbox "Выбрать все фотографии" [ref=e1283] [cursor=pointer]
+            - generic [ref=e1284]: Выбрать все на странице
+          - generic [ref=e1285]:
+            - article [ref=e1286]:
+              - generic [ref=e1287]:
+                - img "Тест Региона 0449" [ref=e1288]
+                - checkbox "Выбрать Тест Региона 0449" [ref=e1290] [cursor=pointer]
+              - combobox "Регион для Тест Региона 0449" [ref=e1292] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр" [selected]
+              - generic [ref=e1293]:
+                - generic [ref=e1294]:
+                  - strong [ref=e1295]: Тест Региона 0449
+                  - generic [ref=e1296]: 0.02 МБ
+                - button "Удалить фото Тест Региона 0449" [ref=e1297] [cursor=pointer]
+            - article [ref=e1301]:
+              - generic [ref=e1302]:
+                - img "Вика Попова" [ref=e1303]
+                - checkbox "Выбрать Вика Попова" [ref=e1305] [cursor=pointer]
+              - combobox "Регион для Вика Попова" [ref=e1307] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1308]:
+                - generic [ref=e1309]:
+                  - strong [ref=e1310]: Вика Попова
+                  - generic [ref=e1311]: 0.19 МБ
+                - button "Удалить фото Вика Попова" [ref=e1312] [cursor=pointer]
+            - article [ref=e1316]:
+              - generic [ref=e1317]:
+                - img "Ира Кудрявцева" [ref=e1318]
+                - checkbox "Выбрать Ира Кудрявцева" [ref=e1320] [cursor=pointer]
+              - combobox "Регион для Ира Кудрявцева" [ref=e1322] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1323]:
+                - generic [ref=e1324]:
+                  - strong [ref=e1325]: Ира Кудрявцева
+                  - generic [ref=e1326]: 0.30 МБ
+                - button "Удалить фото Ира Кудрявцева" [ref=e1327] [cursor=pointer]
+            - article [ref=e1331]:
+              - generic [ref=e1332]:
+                - img "Вика Якунина" [ref=e1333]
+                - checkbox "Выбрать Вика Якунина" [ref=e1335] [cursor=pointer]
+              - combobox "Регион для Вика Якунина" [ref=e1337] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1338]:
+                - generic [ref=e1339]:
+                  - strong [ref=e1340]: Вика Якунина
+                  - generic [ref=e1341]: 0.53 МБ
+                - button "Удалить фото Вика Якунина" [ref=e1342] [cursor=pointer]
+            - article [ref=e1346]:
+              - generic [ref=e1347]:
+                - img "Юля Сидорова" [ref=e1348]
+                - checkbox "Выбрать Юля Сидорова" [ref=e1350] [cursor=pointer]
+              - combobox "Регион для Юля Сидорова" [ref=e1352] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1353]:
+                - generic [ref=e1354]:
+                  - strong [ref=e1355]: Юля Сидорова
+                  - generic [ref=e1356]: 0.70 МБ
+                - button "Удалить фото Юля Сидорова" [ref=e1357] [cursor=pointer]
+            - article [ref=e1361]:
+              - generic [ref=e1362]:
+                - img "Катя Щербакова" [ref=e1363]
+                - checkbox "Выбрать Катя Щербакова" [ref=e1365] [cursor=pointer]
+              - combobox "Регион для Катя Щербакова" [ref=e1367] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1368]:
+                - generic [ref=e1369]:
+                  - strong [ref=e1370]: Катя Щербакова
+                  - generic [ref=e1371]: 0.18 МБ
+                - button "Удалить фото Катя Щербакова" [ref=e1372] [cursor=pointer]
+            - article [ref=e1376]:
+              - generic [ref=e1377]:
+                - img "Оля Ручкина" [ref=e1378]
+                - checkbox "Выбрать Оля Ручкина" [ref=e1380] [cursor=pointer]
+              - combobox "Регион для Оля Ручкина" [ref=e1382] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1383]:
+                - generic [ref=e1384]:
+                  - strong [ref=e1385]: Оля Ручкина
+                  - generic [ref=e1386]: 2.61 МБ
+                - button "Удалить фото Оля Ручкина" [ref=e1387] [cursor=pointer]
+            - article [ref=e1391]:
+              - generic [ref=e1392]:
+                - img "Ваня Петров" [ref=e1393]
+                - checkbox "Выбрать Ваня Петров" [ref=e1395] [cursor=pointer]
+              - combobox "Регион для Ваня Петров" [ref=e1397] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1398]:
+                - generic [ref=e1399]:
+                  - strong [ref=e1400]: Ваня Петров
+                  - generic [ref=e1401]: 0.39 МБ
+                - button "Удалить фото Ваня Петров" [ref=e1402] [cursor=pointer]
+            - article [ref=e1406]:
+              - generic [ref=e1407]:
+                - img "Маша Леошина" [ref=e1408]
+                - checkbox "Выбрать Маша Леошина" [ref=e1410] [cursor=pointer]
+              - combobox "Регион для Маша Леошина" [ref=e1412] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1413]:
+                - generic [ref=e1414]:
+                  - strong [ref=e1415]: Маша Леошина
+                  - generic [ref=e1416]: 0.33 МБ
+                - button "Удалить фото Маша Леошина" [ref=e1417] [cursor=pointer]
+            - article [ref=e1421]:
+              - generic [ref=e1422]:
+                - img "Вика Ключникова" [ref=e1423]
+                - checkbox "Выбрать Вика Ключникова" [ref=e1425] [cursor=pointer]
+              - combobox "Регион для Вика Ключникова" [ref=e1427] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1428]:
+                - generic [ref=e1429]:
+                  - strong [ref=e1430]: Вика Ключникова
+                  - generic [ref=e1431]: 0.08 МБ
+                - button "Удалить фото Вика Ключникова" [ref=e1432] [cursor=pointer]
+            - article [ref=e1436]:
+              - generic [ref=e1437]:
+                - img "Агеева" [ref=e1438]
+                - checkbox "Выбрать Агеева" [ref=e1440] [cursor=pointer]
+              - combobox "Регион для Агеева" [ref=e1442] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1443]:
+                - generic [ref=e1444]:
+                  - strong [ref=e1445]: Агеева
+                  - generic [ref=e1446]: 0.25 МБ
+                - button "Удалить фото Агеева" [ref=e1447] [cursor=pointer]
+            - article [ref=e1451]:
+              - generic [ref=e1452]:
+                - img "Артем Кибалюк" [ref=e1453]
+                - checkbox "Выбрать Артем Кибалюк" [ref=e1455] [cursor=pointer]
+              - combobox "Регион для Артем Кибалюк" [ref=e1457] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1458]:
+                - generic [ref=e1459]:
+                  - strong [ref=e1460]: Артем Кибалюк
+                  - generic [ref=e1461]: 0.09 МБ
+                - button "Удалить фото Артем Кибалюк" [ref=e1462] [cursor=pointer]
+            - article [ref=e1466]:
+              - generic [ref=e1467]:
+                - img "Юля Кадяева" [ref=e1468]
+                - checkbox "Выбрать Юля Кадяева" [ref=e1470] [cursor=pointer]
+              - combobox "Регион для Юля Кадяева" [ref=e1472] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1473]:
+                - generic [ref=e1474]:
+                  - strong [ref=e1475]: Юля Кадяева
+                  - generic [ref=e1476]: 4.33 МБ
+                - button "Удалить фото Юля Кадяева" [ref=e1477] [cursor=pointer]
+            - article [ref=e1481]:
+              - generic [ref=e1482]:
+                - img "Белинский" [ref=e1483]
+                - checkbox "Выбрать Белинский" [ref=e1485] [cursor=pointer]
+              - combobox "Регион для Белинский" [ref=e1487] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1488]:
+                - generic [ref=e1489]:
+                  - strong [ref=e1490]: Белинский
+                  - generic [ref=e1491]: 2.93 МБ
+                - button "Удалить фото Белинский" [ref=e1492] [cursor=pointer]
+            - article [ref=e1496]:
+              - generic [ref=e1497]:
+                - img "Жанна Журавлева" [ref=e1498]
+                - checkbox "Выбрать Жанна Журавлева" [ref=e1500] [cursor=pointer]
+              - combobox "Регион для Жанна Журавлева" [ref=e1502] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1503]:
+                - generic [ref=e1504]:
+                  - strong [ref=e1505]: Жанна Журавлева
+                  - generic [ref=e1506]: 0.06 МБ
+                - button "Удалить фото Жанна Журавлева" [ref=e1507] [cursor=pointer]
+            - article [ref=e1511]:
+              - generic [ref=e1512]:
+                - img "Юлиана Алимасова" [ref=e1513]
+                - checkbox "Выбрать Юлиана Алимасова" [ref=e1515] [cursor=pointer]
+              - combobox "Регион для Юлиана Алимасова" [ref=e1517] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1518]:
+                - generic [ref=e1519]:
+                  - strong [ref=e1520]: Юлиана Алимасова
+                  - generic [ref=e1521]: 0.21 МБ
+                - button "Удалить фото Юлиана Алимасова" [ref=e1522] [cursor=pointer]
+            - article [ref=e1526]:
+              - generic [ref=e1527]:
+                - img "Инсаркина" [ref=e1528]
+                - checkbox "Выбрать Инсаркина" [ref=e1530] [cursor=pointer]
+              - combobox "Регион для Инсаркина" [ref=e1532] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1533]:
+                - generic [ref=e1534]:
+                  - strong [ref=e1535]: Инсаркина
+                  - generic [ref=e1536]: 0.13 МБ
+                - button "Удалить фото Инсаркина" [ref=e1537] [cursor=pointer]
+            - article [ref=e1541]:
+              - generic [ref=e1542]:
+                - img "Катя Димитриева" [ref=e1543]
+                - checkbox "Выбрать Катя Димитриева" [ref=e1545] [cursor=pointer]
+              - combobox "Регион для Катя Димитриева" [ref=e1547] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1548]:
+                - generic [ref=e1549]:
+                  - strong [ref=e1550]: Катя Димитриева
+                  - generic [ref=e1551]: 1.64 МБ
+                - button "Удалить фото Катя Димитриева" [ref=e1552] [cursor=pointer]
+            - article [ref=e1556]:
+              - generic [ref=e1557]:
+                - img "Шелехова" [ref=e1558]
+                - checkbox "Выбрать Шелехова" [ref=e1560] [cursor=pointer]
+              - combobox "Регион для Шелехова" [ref=e1562] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1563]:
+                - generic [ref=e1564]:
+                  - strong [ref=e1565]: Шелехова
+                  - generic [ref=e1566]: 0.07 МБ
+                - button "Удалить фото Шелехова" [ref=e1567] [cursor=pointer]
+            - article [ref=e1571]:
+              - generic [ref=e1572]:
+                - img "Валерий Ким" [ref=e1573]
+                - checkbox "Выбрать Валерий Ким" [ref=e1575] [cursor=pointer]
+              - combobox "Регион для Валерий Ким" [ref=e1577] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1578]:
+                - generic [ref=e1579]:
+                  - strong [ref=e1580]: Валерий Ким
+                  - generic [ref=e1581]: 0.14 МБ
+                - button "Удалить фото Валерий Ким" [ref=e1582] [cursor=pointer]
+            - article [ref=e1586]:
+              - generic [ref=e1587]:
+                - img "Шпагина" [ref=e1588]
+                - checkbox "Выбрать Шпагина" [ref=e1590] [cursor=pointer]
+              - combobox "Регион для Шпагина" [ref=e1592] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1593]:
+                - generic [ref=e1594]:
+                  - strong [ref=e1595]: Шпагина
+                  - generic [ref=e1596]: 0.21 МБ
+                - button "Удалить фото Шпагина" [ref=e1597] [cursor=pointer]
+            - article [ref=e1601]:
+              - generic [ref=e1602]:
+                - img "Русинова" [ref=e1603]
+                - checkbox "Выбрать Русинова" [ref=e1605] [cursor=pointer]
+              - combobox "Регион для Русинова" [ref=e1607] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1608]:
+                - generic [ref=e1609]:
+                  - strong [ref=e1610]: Русинова
+                  - generic [ref=e1611]: 0.19 МБ
+                - button "Удалить фото Русинова" [ref=e1612] [cursor=pointer]
+            - article [ref=e1616]:
+              - generic [ref=e1617]:
+                - img "Серебренникова" [ref=e1618]
+                - checkbox "Выбрать Серебренникова" [ref=e1620] [cursor=pointer]
+              - combobox "Регион для Серебренникова" [ref=e1622] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1623]:
+                - generic [ref=e1624]:
+                  - strong [ref=e1625]: Серебренникова
+                  - generic [ref=e1626]: 0.24 МБ
+                - button "Удалить фото Серебренникова" [ref=e1627] [cursor=pointer]
+            - article [ref=e1631]:
+              - generic [ref=e1632]:
+                - img "Смирнова" [ref=e1633]
+                - checkbox "Выбрать Смирнова" [ref=e1635] [cursor=pointer]
+              - combobox "Регион для Смирнова" [ref=e1637] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1638]:
+                - generic [ref=e1639]:
+                  - strong [ref=e1640]: Смирнова
+                  - generic [ref=e1641]: 2.11 МБ
+                - button "Удалить фото Смирнова" [ref=e1642] [cursor=pointer]
+            - article [ref=e1646]:
+              - generic [ref=e1647]:
+                - img "Саулова" [ref=e1648]
+                - checkbox "Выбрать Саулова" [ref=e1650] [cursor=pointer]
+              - combobox "Регион для Саулова" [ref=e1652] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье"
+                - option "Северо-Запад" [selected]
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1653]:
+                - generic [ref=e1654]:
+                  - strong [ref=e1655]: Саулова
+                  - generic [ref=e1656]: 1.57 МБ
+                - button "Удалить фото Саулова" [ref=e1657] [cursor=pointer]
+            - article [ref=e1661]:
+              - generic [ref=e1662]:
+                - img "Полина Климова" [ref=e1663]
+                - checkbox "Выбрать Полина Климова" [ref=e1665] [cursor=pointer]
+              - combobox "Регион для Полина Климова" [ref=e1667] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1668]:
+                - generic [ref=e1669]:
+                  - strong [ref=e1670]: Полина Климова
+                  - generic [ref=e1671]: 4.58 МБ
+                - button "Удалить фото Полина Климова" [ref=e1672] [cursor=pointer]
+            - article [ref=e1676]:
+              - generic [ref=e1677]:
+                - img "Юля Могиленко" [ref=e1678]
+                - checkbox "Выбрать Юля Могиленко" [ref=e1680] [cursor=pointer]
+              - combobox "Регион для Юля Могиленко" [ref=e1682] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1683]:
+                - generic [ref=e1684]:
+                  - strong [ref=e1685]: Юля Могиленко
+                  - generic [ref=e1686]: 0.27 МБ
+                - button "Удалить фото Юля Могиленко" [ref=e1687] [cursor=pointer]
+            - article [ref=e1691]:
+              - generic [ref=e1692]:
+                - img "Эсмира Мамедова" [ref=e1693]
+                - checkbox "Выбрать Эсмира Мамедова" [ref=e1695] [cursor=pointer]
+              - combobox "Регион для Эсмира Мамедова" [ref=e1697] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1698]:
+                - generic [ref=e1699]:
+                  - strong [ref=e1700]: Эсмира Мамедова
+                  - generic [ref=e1701]: 3.63 МБ
+                - button "Удалить фото Эсмира Мамедова" [ref=e1702] [cursor=pointer]
+            - article [ref=e1706]:
+              - generic [ref=e1707]:
+                - img "Ульяна Огородникова" [ref=e1708]
+                - checkbox "Выбрать Ульяна Огородникова" [ref=e1710] [cursor=pointer]
+              - combobox "Регион для Ульяна Огородникова" [ref=e1712] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1713]:
+                - generic [ref=e1714]:
+                  - strong [ref=e1715]: Ульяна Огородникова
+                  - generic [ref=e1716]: 0.43 МБ
+                - button "Удалить фото Ульяна Огородникова" [ref=e1717] [cursor=pointer]
+            - article [ref=e1721]:
+              - generic [ref=e1722]:
+                - img "Анастасия Куликова" [ref=e1723]
+                - checkbox "Выбрать Анастасия Куликова" [ref=e1725] [cursor=pointer]
+              - combobox "Регион для Анастасия Куликова" [ref=e1727] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1728]:
+                - generic [ref=e1729]:
+                  - strong [ref=e1730]: Анастасия Куликова
+                  - generic [ref=e1731]: 0.48 МБ
+                - button "Удалить фото Анастасия Куликова" [ref=e1732] [cursor=pointer]
+            - article [ref=e1736]:
+              - generic [ref=e1737]:
+                - img "Надежда Куницына" [ref=e1738]
+                - checkbox "Выбрать Надежда Куницына" [ref=e1740] [cursor=pointer]
+              - combobox "Регион для Надежда Куницына" [ref=e1742] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1743]:
+                - generic [ref=e1744]:
+                  - strong [ref=e1745]: Надежда Куницына
+                  - generic [ref=e1746]: 0.16 МБ
+                - button "Удалить фото Надежда Куницына" [ref=e1747] [cursor=pointer]
+            - article [ref=e1751]:
+              - generic [ref=e1752]:
+                - img "Карина Петросян" [ref=e1753]
+                - checkbox "Выбрать Карина Петросян" [ref=e1755] [cursor=pointer]
+              - combobox "Регион для Карина Петросян" [ref=e1757] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1758]:
+                - generic [ref=e1759]:
+                  - strong [ref=e1760]: Карина Петросян
+                  - generic [ref=e1761]: 0.21 МБ
+                - button "Удалить фото Карина Петросян" [ref=e1762] [cursor=pointer]
+            - article [ref=e1766]:
+              - generic [ref=e1767]:
+                - img "Софья Артемова" [ref=e1768]
+                - checkbox "Выбрать Софья Артемова" [ref=e1770] [cursor=pointer]
+              - combobox "Регион для Софья Артемова" [ref=e1772] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1773]:
+                - generic [ref=e1774]:
+                  - strong [ref=e1775]: Софья Артемова
+                  - generic [ref=e1776]: 0.24 МБ
+                - button "Удалить фото Софья Артемова" [ref=e1777] [cursor=pointer]
+            - article [ref=e1781]:
+              - generic [ref=e1782]:
+                - img "Максим Антонов" [ref=e1783]
+                - checkbox "Выбрать Максим Антонов" [ref=e1785] [cursor=pointer]
+              - combobox "Регион для Максим Антонов" [ref=e1787] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1788]:
+                - generic [ref=e1789]:
+                  - strong [ref=e1790]: Максим Антонов
+                  - generic [ref=e1791]: 2.18 МБ
+                - button "Удалить фото Максим Антонов" [ref=e1792] [cursor=pointer]
+            - article [ref=e1796]:
+              - generic [ref=e1797]:
+                - img "Валентина Глущенко" [ref=e1798]
+                - checkbox "Выбрать Валентина Глущенко" [ref=e1800] [cursor=pointer]
+              - combobox "Регион для Валентина Глущенко" [ref=e1802] [cursor=pointer]:
+                - option "Юг" [selected]
+                - option "Поволжье"
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1803]:
+                - generic [ref=e1804]:
+                  - strong [ref=e1805]: Валентина Глущенко
+                  - generic [ref=e1806]: 1.00 МБ
+                - button "Удалить фото Валентина Глущенко" [ref=e1807] [cursor=pointer]
+            - article [ref=e1811]:
+              - generic [ref=e1812]:
+                - img "Кристина Тахалькова" [ref=e1813]
+                - checkbox "Выбрать Кристина Тахалькова" [ref=e1815] [cursor=pointer]
+              - combobox "Регион для Кристина Тахалькова" [ref=e1817] [cursor=pointer]:
+                - option "Юг"
+                - option "Поволжье" [selected]
+                - option "Северо-Запад"
+                - option "Урал"
+                - option "Сибирь"
+                - option "Центр"
+              - generic [ref=e1818]:
+                - generic [ref=e1819]:
+                  - strong [ref=e1820]: Кристина Тахалькова
+                  - generic [ref=e1821]: 0.30 МБ
+                - button "Удалить фото Кристина Тахалькова" [ref=e1822] [cursor=pointer]
+  - region "Notifications alt+T"

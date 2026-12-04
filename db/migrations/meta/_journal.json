@@ -15,6 +15,13 @@
       "when": 1796378227700,
       "tag": "0001_restore-unique-indexes",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1796392001679,
+      "tag": "0002_slimy_synch",
+      "breakpoints": true
     }
   ]
 }

@@ -1,0 +1,66 @@
+- generic:
+  - generic:
+    - generic [aria-hidden]:
+      - banner:
+        - link:
+          - /url: /
+          - generic:
+            - generic: Угадай коллегу
+            - generic: Создано HR-командой Mango Office с любовью
+        - link:
+          - /url: /admin
+          - text: Для организатора
+      - main:
+        - generic:
+          - generic: Новогодняя командная игра
+          - heading [level=1]: Угадай коллегу
+          - paragraph: Узнаёте команду не только по переписке? Проверим. Один портрет, одно имя — и немного зимнего волшебства.
+          - generic: Верный ответ — снежинка. Ошибка — шишка.
+        - region:
+          - generic: Начнём знакомство
+          - heading [level=2]: Как вас зовут?
+          - paragraph: Регистрация не нужна. Сохраним имя, прогресс и результат.
+          - generic:
+            - generic:
+              - textbox:
+                - /placeholder: " "
+              - generic: Имя и фамилия
+            - generic: Можно вводить без учёта регистра и лишних пробелов.
+            - group:
+              - generic: Ваш регион
+              - generic:
+                - generic:
+                  - radio
+                  - text: Юг
+                - generic:
+                  - radio
+                  - text: Поволжье
+                - generic:
+                  - radio
+                  - text: Северо-Запад
+                - generic:
+                  - radio
+                  - text: Урал
+                - generic:
+                  - radio
+                  - text: Сибирь
+                - generic:
+                  - radio
+                  - text: Центр
+              - generic: Покажем фотографии коллег только из этого региона.
+            - button: Начать игру
+          - link:
+            - /url: /hall-of-fame
+            - generic:
+              - strong: Зал зимней славы
+              - generic: Посмотреть рейтинг без игры
+    - region "Notifications alt+T"
+  - dialog [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e18]: Mango Office · HR-команда
+      - heading "Привет!" [level=2] [ref=e19]
+      - paragraph [ref=e20]:
+        - generic [ref=e21]: На связи HR-команда Mango Office, мы подготовили эту игру, чтобы ты снова окунулся в атмосферу детства, где каждый праздник ощущался по истине волшебно, где шерстяная варежка прилипала к качеле, мама будила с утра горячими блинчиками, а выпавший снег означал румянец на щечках.
+        - generic [ref=e22]: "Сейчас ты сможешь проверить свою интуицию: угадай, кто из этих очаровательных карапузов сейчас закрывает сложные задачи и проводит деловые созвоны"
+      - button "В игру!" [active] [ref=e23] [cursor=pointer]
+    - button "Закрыть" [ref=e26] [cursor=pointer]

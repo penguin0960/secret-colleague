@@ -1,0 +1,26 @@
+- generic [ref=e29]:
+  - generic [ref=e128]:
+    - banner [ref=e129]:
+      - link "Угадай коллегу — на главную" [ref=e130] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e144]:
+          - generic [ref=e145]: Угадай коллегу
+          - generic [ref=e146]: Создано HR-командой Mango Office с любовью
+      - link "Вернуться к игре" [ref=e149] [cursor=pointer]:
+        - /url: /
+    - main [ref=e150]:
+      - generic [ref=e151]:
+        - generic [ref=e152]: Только для организатора
+        - heading "Пульт зимнего волшебства" [level=1] [ref=e157]: Пультзимнего волшебства
+        - paragraph [ref=e158]: Добавляйте коллег, следите за фотографиями и поддерживайте порядок в Зале зимней славы.
+      - generic [ref=e159]:
+        - generic [ref=e160]: Защищённый вход
+        - heading "Пароль администратора" [level=2] [ref=e161]
+        - paragraph [ref=e162]: После входа доступ сохранится в этом браузере на 8 часов.
+        - generic [ref=e163]:
+          - generic [ref=e164]: Пароль
+          - generic [ref=e165]:
+            - textbox "Пароль" [active] [ref=e166]
+            - button "Показать пароль" [ref=e167] [cursor=pointer]
+          - button "Войти в админку" [ref=e171] [cursor=pointer]
+  - region "Notifications alt+T"
