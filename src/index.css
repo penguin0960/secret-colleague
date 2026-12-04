@@ -209,8 +209,8 @@
 .brand > svg { flex: 0 0 auto; color: var(--ice); filter: drop-shadow(0 0 8px rgb(127 211 255 / 0.5)); }
 .brand-copy { display: grid; min-width: 0; gap: 3px; }
 .brand-title { line-height: 1.15; white-space: nowrap; }
-.brand-signature { display: flex; align-items: center; min-width: 0; gap: 4px; color: var(--text-muted); font-family: var(--font-body); font-size: 9px; font-weight: 500; line-height: 1.35; letter-spacing: 0; overflow-wrap: break-word; }
-.brand-signature svg { flex: 0 0 auto; width: 11px; height: 11px; color: var(--berry); fill: rgb(226 59 90 / 0.18); }
+.brand-signature { display: flex; align-items: center; min-width: 0; gap: 4px; color: var(--silver); font-family: var(--font-body); font-size: 10px; font-weight: 600; line-height: 1.35; letter-spacing: 0; overflow-wrap: break-word; }
+.brand-signature svg { flex: 0 0 auto; width: 12px; height: 12px; color: var(--berry); fill: rgb(226 59 90 / 0.18); }
 .header-link { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 8px 12px; border: 1px solid var(--glass-border); border-radius: 999px; background: rgb(186 214 247 / 0.045); color: var(--text-muted); font-size: 12px; font-weight: 750; text-decoration: none; backdrop-filter: blur(12px); transition: color 180ms, border-color 180ms, background 180ms; }
 .header-link:hover { border-color: rgb(127 211 255 / 0.45); background: rgb(127 211 255 / 0.08); color: var(--ice); }
 
@@ -772,6 +772,8 @@ input:focus { border-color: var(--ice); background: rgb(5 6 15 / 0.58); box-shad
 @media (min-width: 768px) {
   .site-header { padding-right: 32px; padding-left: 32px; }
   .brand { gap: 12px; font-size: 13px; }
+  .brand-signature { font-size: 12px; }
+  .brand-signature svg { width: 14px; height: 14px; }
   .header-link { min-height: 44px; padding: 9px 16px; font-size: 13px; }
   .start-layout, .game-main, .result-main, .admin-main, .admin-login-layout, .public-hall, .center-state { padding-right: 32px; padding-left: 32px; }
   .start-layout { grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.82fr); gap: 52px; padding-top: 44px; }
